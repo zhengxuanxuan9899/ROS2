@@ -1,0 +1,1035 @@
+[0.013s] Invoking command in '/home/ubuntu/ros2_ws/src/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ros2_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/install/interfaces
+[0.551s] -- The C compiler identification is GNU 13.3.0
+[1.057s] -- The CXX compiler identification is GNU 13.3.0
+[1.134s] -- Detecting C compiler ABI info
+[1.449s] -- Detecting C compiler ABI info - done
+[1.469s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.477s] -- Detecting C compile features
+[1.480s] -- Detecting C compile features - done
+[1.511s] -- Detecting CXX compiler ABI info
+[1.781s] -- Detecting CXX compiler ABI info - done
+[1.817s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.818s] -- Detecting CXX compile features
+[1.821s] -- Detecting CXX compile features - done
+[1.837s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.282s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.747s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.887s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.926s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.008s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.090s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.211s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[3.349s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[3.431s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[3.479s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[5.696s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[8.385s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.475s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.490s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[9.970s] -- Found PythonExtra: /usr/bin/python3  
+[11.623s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[11.847s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[12.024s] -- Added test 'copyright' to check source files copyright and LICENSE
+[12.034s] -- Added test 'lint_cmake' to check CMake code style
+[12.042s] -- Added test 'xmllint' to check XML markup files
+[12.062s] -- Configuring done (12.0s)
+[12.313s] -- Generating done (0.2s)
+[12.348s] -- Build files have been written to: /home/ubuntu/ros2_ws/src/build/interfaces
+[12.403s] Invoked command in '/home/ubuntu/ros2_ws/src/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ros2_ws/src/interfaces -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/install/interfaces
+[12.404s] Invoking command in '/home/ubuntu/ros2_ws/src/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/interfaces -- -j4 -l4
+[12.597s] [  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[12.603s] [  0%] Built target ament_cmake_python_copy_interfaces
+[13.280s] running egg_info
+[13.282s] creating interfaces.egg-info
+[13.332s] writing interfaces.egg-info/PKG-INFO
+[13.336s] writing dependency_links to interfaces.egg-info/dependency_links.txt
+[13.336s] writing top-level names to interfaces.egg-info/top_level.txt
+[13.338s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[13.455s] reading manifest file 'interfaces.egg-info/SOURCES.txt'
+[13.456s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[13.606s] [  0%] Built target ament_cmake_python_build_interfaces_egg
+[14.333s] [  0%] Built target interfaces__rosidl_generator_type_description
+[14.387s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[14.416s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[21.185s] [  1%] Built target interfaces__cpp
+[24.033s] [  2%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_detect__type_support.c.o[0m
+[24.043s] [  2%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_detect__functions.c.o[0m
+[24.049s] [  2%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_detect__description.c.o[0m
+[24.056s] [  2%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_info__description.c.o[0m
+[24.235s] [  3%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_info__functions.c.o[0m
+[24.282s] [  3%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_info__type_support.c.o[0m
+[24.315s] [  3%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/colors_info__description.c.o[0m
+[24.317s] [  4%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/colors_info__functions.c.o[0m
+[24.538s] [  4%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/colors_info__type_support.c.o[0m
+[24.566s] [  4%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/line_roi__description.c.o[0m
+[24.624s] [  4%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/line_roi__type_support.c.o[0m
+[24.641s] [  5%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/line_roi__functions.c.o[0m
+[24.736s] [  6%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/object_info__description.c.o[0m
+[24.751s] [  6%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/object_info__functions.c.o[0m
+[24.915s] [  6%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/object_info__type_support.c.o[0m
+[25.024s] [  7%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/objects_info__description.c.o[0m
+[25.028s] [  7%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/objects_info__functions.c.o[0m
+[25.081s] [  7%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/objects_info__type_support.c.o[0m
+[25.109s] [  8%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pixel_position__description.c.o[0m
+[25.330s] [  8%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pixel_position__functions.c.o[0m
+[25.352s] [  8%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/point2_d__functions.c.o[0m
+[25.358s] [  8%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/point2_d__description.c.o[0m
+[25.366s] [  9%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pixel_position__type_support.c.o[0m
+[25.544s] [ 10%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/point2_d__type_support.c.o[0m
+[25.546s] [ 10%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/points__description.c.o[0m
+[25.665s] [ 10%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/points__functions.c.o[0m
+[25.769s] [ 11%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/points__type_support.c.o[0m
+[25.850s] [ 11%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pose2_d__description.c.o[0m
+[25.959s] [ 12%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pose2_d__functions.c.o[0m
+[26.017s] [ 12%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pose2_d__type_support.c.o[0m
+[26.042s] [ 12%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/roi__description.c.o[0m
+[26.064s] [ 13%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/roi__functions.c.o[0m
+[26.283s] [ 13%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/roi__type_support.c.o[0m
+[26.383s] [ 14%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/get_pose__description.c.o[0m
+[26.442s] [ 14%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/get_pose__functions.c.o[0m
+[26.478s] [ 14%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/get_pose__type_support.c.o[0m
+[26.576s] [ 15%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_circle_roi__description.c.o[0m
+[26.805s] [ 15%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_circle_roi__functions.c.o[0m
+[26.845s] [ 15%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_circle_roi__type_support.c.o[0m
+[26.888s] [ 16%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_detect_param__description.c.o[0m
+[27.068s] [ 16%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_detect_param__functions.c.o[0m
+[27.146s] [ 17%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_detect_param__type_support.c.o[0m
+[27.212s] [ 17%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_rgba__description.c.o[0m
+[27.379s] [ 17%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_rgba__functions.c.o[0m
+[27.407s] [ 18%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_rgba__type_support.c.o[0m
+[27.571s] [ 18%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64_list__description.c.o[0m
+[27.654s] [ 18%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64_list__functions.c.o[0m
+[27.764s] [ 19%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64_list__type_support.c.o[0m
+[27.893s] [ 19%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64__description.c.o[0m
+[28.019s] [ 20%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64__functions.c.o[0m
+[28.059s] [ 20%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_int64__description.c.o[0m
+[28.077s] [ 20%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64__type_support.c.o[0m
+[28.238s] [ 21%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_int64__functions.c.o[0m
+[28.309s] [ 21%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_int64__type_support.c.o[0m
+[28.311s] [ 21%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_line_roi__description.c.o[0m
+[28.592s] [ 22%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_line_roi__functions.c.o[0m
+[28.637s] [ 23%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_point__description.c.o[0m
+[28.659s] [ 23%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_line_roi__type_support.c.o[0m
+[28.692s] [ 23%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_point__functions.c.o[0m
+[28.984s] [ 23%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_point__type_support.c.o[0m
+[29.132s] [ 24%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose2_d__description.c.o[0m
+[29.152s] [ 25%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose2_d__type_support.c.o[0m
+[29.190s] [ 25%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose2_d__functions.c.o[0m
+[29.234s] [ 25%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose__description.c.o[0m
+[29.472s] [ 25%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose__functions.c.o[0m
+[29.565s] [ 26%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose__type_support.c.o[0m
+[29.651s] [ 26%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string_list__description.c.o[0m
+[29.793s] [ 26%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string_list__functions.c.o[0m
+[29.964s] [ 27%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string_list__type_support.c.o[0m
+[30.074s] [ 27%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string__description.c.o[0m
+[30.178s] [ 27%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string__type_support.c.o[0m
+[30.179s] [ 28%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string__functions.c.o[0m
+[30.885s] [ 28%] [32m[1mLinking C shared library libinterfaces__rosidl_generator_c.so[0m
+[31.399s] [ 28%] Built target interfaces__rosidl_generator_c
+[31.470s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[31.510s] [ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[31.510s] [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[31.512s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[34.803s] [ 29%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/color_detect__type_support.cpp.o[0m
+[35.704s] [ 29%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/color_info__type_support.cpp.o[0m
+[38.459s] [ 30%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/colors_info__type_support.cpp.o[0m
+[39.810s] [ 30%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/color_detect__type_support.c.o[0m
+[40.141s] [ 31%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/color_info__type_support.c.o[0m
+[40.346s] [ 31%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/colors_info__type_support.c.o[0m
+[40.585s] [ 31%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/line_roi__type_support.c.o[0m
+[40.744s] [ 32%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/object_info__type_support.c.o[0m
+[40.942s] [ 32%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/objects_info__type_support.c.o[0m
+[41.025s] [ 32%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/line_roi__type_support.cpp.o[0m
+[41.161s] [ 33%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/pixel_position__type_support.c.o[0m
+[41.269s] [ 33%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/point2_d__type_support.c.o[0m
+[41.386s] [ 33%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/points__type_support.c.o[0m
+[41.571s] [ 34%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/pose2_d__type_support.c.o[0m
+[41.897s] [ 34%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/roi__type_support.c.o[0m
+[42.159s] [ 34%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/get_pose__type_support.c.o[0m
+[42.701s] [ 35%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_circle_roi__type_support.c.o[0m
+[43.010s] [ 35%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/object_info__type_support.cpp.o[0m
+[43.095s] [ 35%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_color_detect_param__type_support.c.o[0m
+[43.508s] [ 36%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_color_rgba__type_support.c.o[0m
+[43.869s] [ 36%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_float64_list__type_support.c.o[0m
+[44.223s] [ 36%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_float64__type_support.c.o[0m
+[44.535s] [ 37%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_int64__type_support.c.o[0m
+[44.688s] [ 37%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/color_detect__type_support.cpp.o[0m
+[44.863s] [ 37%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_line_roi__type_support.c.o[0m
+[45.068s] [ 37%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_point__type_support.c.o[0m
+[45.181s] [ 38%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/color_detect__type_support_c.cpp.o[0m
+[45.428s] [ 39%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_pose2_d__type_support.c.o[0m
+[45.469s] [ 40%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/objects_info__type_support.cpp.o[0m
+[45.704s] [ 40%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_pose__type_support.c.o[0m
+[46.147s] [ 41%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_string_list__type_support.c.o[0m
+[46.379s] [ 41%] [32mBuilding C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_string__type_support.c.o[0m
+[46.664s] [ 41%] [32m[1mLinking C shared library libinterfaces__rosidl_typesupport_introspection_c.so[0m
+[47.011s] [ 41%] Built target interfaces__rosidl_typesupport_introspection_c
+[47.238s] [ 41%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/pixel_position__type_support.cpp.o[0m
+[48.054s] [ 42%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/color_info__type_support.cpp.o[0m
+[48.522s] [ 42%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/color_info__type_support_c.cpp.o[0m
+[49.204s] [ 42%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/point2_d__type_support.cpp.o[0m
+[50.997s] [ 43%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/points__type_support.cpp.o[0m
+[51.584s] [ 43%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/colors_info__type_support_c.cpp.o[0m
+[51.598s] [ 43%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/colors_info__type_support.cpp.o[0m
+[52.419s] [ 43%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/pose2_d__type_support.cpp.o[0m
+[53.237s] [ 44%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/line_roi__type_support_c.cpp.o[0m
+[53.357s] [ 45%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/line_roi__type_support.cpp.o[0m
+[53.704s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/roi__type_support.cpp.o[0m
+[54.687s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/object_info__type_support_c.cpp.o[0m
+[55.180s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/object_info__type_support.cpp.o[0m
+[55.204s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/get_pose__type_support.cpp.o[0m
+[56.764s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_circle_roi__type_support.cpp.o[0m
+[56.960s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/objects_info__type_support_c.cpp.o[0m
+[57.192s] [ 46%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/objects_info__type_support.cpp.o[0m
+[58.438s] [ 47%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_color_detect_param__type_support.cpp.o[0m
+[59.127s] [ 48%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/pixel_position__type_support_c.cpp.o[0m
+[59.357s] [ 49%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/pixel_position__type_support.cpp.o[0m
+[60.131s] [ 49%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_color_rgba__type_support.cpp.o[0m
+[60.769s] [ 49%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/point2_d__type_support_c.cpp.o[0m
+[61.105s] [ 49%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o[0m
+[61.778s] [ 49%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_float64_list__type_support.cpp.o[0m
+[62.452s] [ 50%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/points__type_support_c.cpp.o[0m
+[63.028s] [ 50%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/points__type_support.cpp.o[0m
+[63.333s] [ 51%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_float64__type_support.cpp.o[0m
+[64.163s] [ 51%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/pose2_d__type_support_c.cpp.o[0m
+[64.801s] [ 52%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o[0m
+[65.068s] [ 52%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_int64__type_support.cpp.o[0m
+[66.193s] [ 52%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/roi__type_support_c.cpp.o[0m
+[66.556s] [ 53%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/roi__type_support.cpp.o[0m
+[66.557s] [ 53%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_line_roi__type_support.cpp.o[0m
+[67.962s] [ 53%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_point__type_support.cpp.o[0m
+[68.282s] [ 54%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/get_pose__type_support_c.cpp.o[0m
+[68.475s] [ 55%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/get_pose__type_support.cpp.o[0m
+[69.666s] [ 55%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_pose2_d__type_support.cpp.o[0m
+[70.074s] [ 55%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_circle_roi__type_support_c.cpp.o[0m
+[70.948s] [ 55%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_circle_roi__type_support.cpp.o[0m
+[71.067s] [ 56%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_pose__type_support.cpp.o[0m
+[72.092s] [ 57%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_color_detect_param__type_support_c.cpp.o[0m
+[72.691s] [ 57%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_string_list__type_support.cpp.o[0m
+[73.148s] [ 57%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_color_detect_param__type_support.cpp.o[0m
+[73.810s] [ 57%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_color_rgba__type_support_c.cpp.o[0m
+[74.769s] [ 57%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_string__type_support.cpp.o[0m
+[75.548s] [ 58%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_color_rgba__type_support.cpp.o[0m
+[75.845s] [ 58%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_float64_list__type_support_c.cpp.o[0m
+[76.465s] [ 59%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_cpp.so[0m
+[77.005s] [ 59%] Built target interfaces__rosidl_typesupport_cpp
+[77.515s] [ 60%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_float64__type_support_c.cpp.o[0m
+[77.671s] [ 60%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_float64_list__type_support.cpp.o[0m
+[79.028s] [ 60%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_int64__type_support_c.cpp.o[0m
+[79.786s] [ 61%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_float64__type_support.cpp.o[0m
+[80.526s] [ 61%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_line_roi__type_support_c.cpp.o[0m
+[81.446s] [ 61%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_int64__type_support.cpp.o[0m
+[81.871s] [ 62%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_point__type_support_c.cpp.o[0m
+[83.283s] [ 62%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_pose2_d__type_support_c.cpp.o[0m
+[83.297s] [ 62%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_line_roi__type_support.cpp.o[0m
+[84.780s] [ 63%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_pose__type_support_c.cpp.o[0m
+[85.191s] [ 64%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_point__type_support.cpp.o[0m
+[86.465s] [ 64%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_string_list__type_support_c.cpp.o[0m
+[87.320s] [ 64%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_pose2_d__type_support.cpp.o[0m
+[88.218s] [ 64%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_string__type_support_c.cpp.o[0m
+[89.431s] [ 64%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_pose__type_support.cpp.o[0m
+[89.710s] [ 65%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_c.so[0m
+[90.005s] [ 65%] Built target interfaces__rosidl_typesupport_fastrtps_c
+[90.890s] [ 66%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_string_list__type_support.cpp.o[0m
+[92.075s] [ 66%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_string__type_support.cpp.o[0m
+[93.159s] [ 67%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[93.447s] [ 67%] Built target interfaces__rosidl_typesupport_fastrtps_cpp
+[93.468s] [ 68%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[95.872s] [ 68%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/color_detect__type_support.cpp.o[0m
+[96.364s] [ 68%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/colors_info__type_support.cpp.o[0m
+[96.944s] [ 68%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/line_roi__type_support.cpp.o[0m
+[97.514s] [ 69%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/object_info__type_support.cpp.o[0m
+[98.096s] [ 69%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/objects_info__type_support.cpp.o[0m
+[98.758s] [ 69%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/pixel_position__type_support.cpp.o[0m
+[99.298s] [ 70%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/point2_d__type_support.cpp.o[0m
+[99.813s] [ 70%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/points__type_support.cpp.o[0m
+[100.385s] [ 71%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/pose2_d__type_support.cpp.o[0m
+[100.940s] [ 71%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/roi__type_support.cpp.o[0m
+[101.467s] [ 71%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/get_pose__type_support.cpp.o[0m
+[102.305s] [ 72%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_circle_roi__type_support.cpp.o[0m
+[103.038s] [ 72%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_color_detect_param__type_support.cpp.o[0m
+[103.882s] [ 72%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_color_rgba__type_support.cpp.o[0m
+[104.584s] [ 73%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_float64_list__type_support.cpp.o[0m
+[105.416s] [ 73%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_float64__type_support.cpp.o[0m
+[106.118s] [ 74%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_int64__type_support.cpp.o[0m
+[106.829s] [ 74%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_line_roi__type_support.cpp.o[0m
+[107.605s] [ 74%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_point__type_support.cpp.o[0m
+[108.321s] [ 75%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_pose2_d__type_support.cpp.o[0m
+[109.038s] [ 75%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_pose__type_support.cpp.o[0m
+[109.880s] [ 75%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_string_list__type_support.cpp.o[0m
+[110.767s] [ 76%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_string__type_support.cpp.o[0m
+[111.467s] [ 77%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/color_info__type_support.cpp.o[0m
+[111.941s] [ 77%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_introspection_cpp.so[0m
+[112.224s] [ 77%] Built target interfaces__rosidl_typesupport_introspection_cpp
+[112.243s] [ 78%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[113.824s] [ 78%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/color_detect__type_support.cpp.o[0m
+[113.904s] [ 78%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/line_roi__type_support.cpp.o[0m
+[113.979s] [ 78%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/object_info__type_support.cpp.o[0m
+[114.056s] [ 79%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/objects_info__type_support.cpp.o[0m
+[114.134s] [ 79%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/pixel_position__type_support.cpp.o[0m
+[114.215s] [ 80%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/point2_d__type_support.cpp.o[0m
+[114.293s] [ 80%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/points__type_support.cpp.o[0m
+[114.374s] [ 80%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/pose2_d__type_support.cpp.o[0m
+[114.454s] [ 81%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/roi__type_support.cpp.o[0m
+[114.532s] [ 81%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/get_pose__type_support.cpp.o[0m
+[114.618s] [ 81%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_circle_roi__type_support.cpp.o[0m
+[114.705s] [ 82%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_color_detect_param__type_support.cpp.o[0m
+[114.791s] [ 82%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_color_rgba__type_support.cpp.o[0m
+[114.877s] [ 83%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_float64_list__type_support.cpp.o[0m
+[114.962s] [ 83%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_float64__type_support.cpp.o[0m
+[115.050s] [ 83%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_int64__type_support.cpp.o[0m
+[115.136s] [ 84%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_line_roi__type_support.cpp.o[0m
+[115.223s] [ 84%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_point__type_support.cpp.o[0m
+[115.307s] [ 84%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_pose2_d__type_support.cpp.o[0m
+[115.396s] [ 85%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_pose__type_support.cpp.o[0m
+[115.481s] [ 85%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_string_list__type_support.cpp.o[0m
+[115.568s] [ 86%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_string__type_support.cpp.o[0m
+[115.653s] [ 87%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/colors_info__type_support.cpp.o[0m
+[115.730s] [ 87%] [32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/color_info__type_support.cpp.o[0m
+[115.811s] [ 87%] [32m[1mLinking CXX shared library libinterfaces__rosidl_typesupport_c.so[0m
+[115.910s] [ 87%] Built target interfaces__rosidl_typesupport_c
+[115.948s] [ 87%] Built target interfaces
+[115.990s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[121.077s] [ 87%] Built target interfaces__py
+[121.117s] [ 88%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_color_detect_s.c.o[0m
+[121.335s] [ 89%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_line_roi_s.c.o[0m
+[121.561s] [ 89%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_object_info_s.c.o[0m
+[121.812s] [ 90%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_objects_info_s.c.o[0m
+[122.042s] [ 90%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_pixel_position_s.c.o[0m
+[122.286s] [ 90%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_point2_d_s.c.o[0m
+[122.580s] [ 90%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_colors_info_s.c.o[0m
+[122.581s] [ 91%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_points_s.c.o[0m
+[122.921s] [ 91%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_pose2_d_s.c.o[0m
+[122.928s] [ 91%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_roi_s.c.o[0m
+[123.309s] [ 92%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_get_pose_s.c.o[0m
+[123.341s] [ 92%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_circle_roi_s.c.o[0m
+[123.945s] [ 93%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_color_detect_param_s.c.o[0m
+[123.951s] [ 93%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_color_rgba_s.c.o[0m
+[124.558s] [ 93%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_float64_list_s.c.o[0m
+[124.624s] [ 94%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_float64_s.c.o[0m
+[125.157s] [ 94%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_int64_s.c.o[0m
+[125.215s] [ 94%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_line_roi_s.c.o[0m
+[125.695s] [ 95%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_point_s.c.o[0m
+[125.710s] [ 95%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_pose2_d_s.c.o[0m
+[126.252s] [ 96%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_pose_s.c.o[0m
+[126.318s] [ 96%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_string_list_s.c.o[0m
+[126.829s] [ 96%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_string_s.c.o[0m
+[127.175s] [ 96%] [32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_color_info_s.c.o[0m
+[127.484s] [ 97%] [32m[1mLinking C shared library libinterfaces__rosidl_generator_py.so[0m
+[127.674s] [ 97%] Built target interfaces__rosidl_generator_py
+[127.734s] [ 97%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[127.737s] [ 97%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[128.467s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[128.489s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[128.577s] [ 99%] Built target interfaces_s__rosidl_typesupport_fastrtps_c
+[128.599s] [ 99%] Built target interfaces_s__rosidl_typesupport_introspection_c
+[128.625s] [100%] [32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[129.260s] [100%] [32m[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_c.so[0m
+[129.336s] [100%] Built target interfaces_s__rosidl_typesupport_c
+[129.365s] Invoked command in '/home/ubuntu/ros2_ws/src/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/interfaces -- -j4 -l4
+[129.368s] Invoking command in '/home/ubuntu/ros2_ws/src/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/interfaces
+[129.388s] -- Install configuration: ""
+[129.390s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces
+[129.391s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorDetect.json
+[129.392s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorInfo.json
+[129.392s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorsInfo.json
+[129.393s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/LineROI.json
+[129.393s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectInfo.json
+[129.393s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectsInfo.json
+[129.393s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/PixelPosition.json
+[129.394s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Point2D.json
+[129.394s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Points.json
+[129.394s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Pose2D.json
+[129.394s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ROI.json
+[129.395s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/GetPose.json
+[129.395s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetCircleROI.json
+[129.395s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorDetectParam.json
+[129.395s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorRGBA.json
+[129.396s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64List.json
+[129.396s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64.json
+[129.396s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetInt64.json
+[129.396s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetLineROI.json
+[129.397s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPoint.json
+[129.397s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose2D.json
+[129.397s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose.json
+[129.397s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetStringList.json
+[129.398s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetString.json
+[129.398s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.398s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.399s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/line_roi.h
+[129.399s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/pixel_position.h
+[129.399s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/object_info.h
+[129.399s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/color_info.h
+[129.399s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/pose2_d.h
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/points.h
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__functions.h
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.h
+[129.400s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__functions.c
+[129.401s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__struct.h
+[129.402s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.h
+[129.402s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__functions.h
+[129.404s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__description.c
+[129.405s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__functions.h
+[129.406s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__description.c
+[129.407s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__struct.h
+[129.408s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__struct.h
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.c
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__functions.h
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.c
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__functions.c
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__description.c
+[129.409s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__functions.h
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__functions.h
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.h
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__functions.c
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.h
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__functions.c
+[129.410s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__description.c
+[129.411s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.c
+[129.411s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__functions.c
+[129.411s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__struct.h
+[129.411s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__functions.h
+[129.411s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__functions.c
+[129.412s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__functions.c
+[129.412s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__functions.h
+[129.412s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.h
+[129.412s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.h
+[129.412s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__struct.h
+[129.413s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.c
+[129.413s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__struct.h
+[129.413s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.c
+[129.413s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__functions.c
+[129.414s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.c
+[129.414s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__description.c
+[129.414s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__struct.h
+[129.414s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.h
+[129.415s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__description.c
+[129.415s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__functions.h
+[129.415s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.c
+[129.415s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__functions.h
+[129.415s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.c
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.c
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__functions.c
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.c
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.h
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__functions.c
+[129.416s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.c
+[129.417s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.h
+[129.417s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__description.c
+[129.417s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.h
+[129.417s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__struct.h
+[129.417s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__description.c
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__struct.h
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__struct.h
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.h
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__functions.c
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__struct.h
+[129.418s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__description.c
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__description.c
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__functions.h
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__description.c
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/point2_d.h
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/objects_info.h
+[129.419s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/color_detect.h
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/colors_info.h
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/roi.h
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_string_list.h
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_float64_list.h
+[129.420s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_line_roi.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_circle_roi.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_pose.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_float64.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_color_detect_param.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_color_rgba.h
+[129.421s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_string.h
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_pose2_d.h
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/get_pose.h
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__struct.h
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__description.c
+[129.422s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__functions.h
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.c
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__functions.c
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.h
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__functions.h
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__functions.c
+[129.423s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.h
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__description.c
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.c
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.c
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__description.c
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__functions.c
+[129.424s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.c
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__description.c
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__struct.h
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__struct.h
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__functions.h
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__functions.h
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.c
+[129.425s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.c
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__struct.h
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__functions.c
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.h
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__functions.h
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.h
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.h
+[129.426s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__description.c
+[129.427s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__description.c
+[129.427s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__functions.h
+[129.427s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__functions.c
+[129.427s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.h
+[129.427s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__functions.c
+[129.428s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__description.c
+[129.428s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__functions.c
+[129.428s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.c
+[129.428s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__struct.h
+[129.428s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__functions.h
+[129.429s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__functions.h
+[129.429s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.c
+[129.429s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__struct.h
+[129.429s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__functions.h
+[129.430s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.c
+[129.430s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__description.c
+[129.430s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__struct.h
+[129.430s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__struct.h
+[129.430s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__description.c
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.h
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.h
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.c
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__functions.h
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__functions.c
+[129.431s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.c
+[129.432s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__functions.c
+[129.432s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__functions.c
+[129.432s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.h
+[129.432s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__functions.c
+[129.432s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__description.c
+[129.433s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__struct.h
+[129.433s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.c
+[129.433s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__struct.h
+[129.433s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__functions.h
+[129.434s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__struct.h
+[129.434s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__functions.c
+[129.434s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__functions.h
+[129.434s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.h
+[129.434s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__description.c
+[129.435s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__description.c
+[129.435s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.h
+[129.435s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.h
+[129.435s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__functions.c
+[129.435s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.c
+[129.436s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.h
+[129.436s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__struct.h
+[129.436s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__functions.h
+[129.436s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__description.c
+[129.437s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__struct.h
+[129.437s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_int64.h
+[129.437s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_point.h
+[129.438s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/library_path.sh
+[129.438s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/library_path.dsv
+[129.438s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_generator_c.so
+[129.440s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_generator_c.so" to ""
+[129.441s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.441s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.441s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[129.441s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.442s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_fastrtps_c.h
+[129.442s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_fastrtps_c.h
+[129.442s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_fastrtps_c.h
+[129.442s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h
+[129.442s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_fastrtps_c.h
+[129.443s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_fastrtps_c.h
+[129.444s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.444s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.444s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_fastrtps_c.h
+[129.444s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_fastrtps_c.h
+[129.444s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_fastrtps_c.h
+[129.445s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_fastrtps_c.h
+[129.446s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_fastrtps_c.h
+[129.446s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_fastrtps_c.h
+[129.446s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_fastrtps_c.h
+[129.446s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so
+[129.448s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[129.449s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.449s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.449s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/color_info.hpp
+[129.449s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/line_roi.hpp
+[129.449s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[129.449s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/colors_info.hpp
+[129.449s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/points.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/color_detect.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/roi.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/pixel_position.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/point2_d.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/pose2_d.hpp
+[129.450s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__traits.hpp
+[129.450s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__builder.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__struct.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__builder.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__struct.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__struct.hpp
+[129.451s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__traits.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__builder.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__builder.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__builder.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__struct.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__traits.hpp
+[129.452s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__struct.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__traits.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__struct.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__traits.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__traits.hpp
+[129.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.hpp
+[129.454s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.hpp
+[129.454s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__builder.hpp
+[129.454s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__struct.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__struct.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__builder.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__struct.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__builder.hpp
+[129.455s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__struct.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__traits.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__traits.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__builder.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.hpp
+[129.456s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__traits.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__traits.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__traits.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__builder.hpp
+[129.457s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__builder.hpp
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__struct.hpp
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/object_info.hpp
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/objects_info.hpp
+[129.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_line_roi.hpp
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_string.hpp
+[129.458s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_float64.hpp
+[129.459s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_point.hpp
+[129.459s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_color_rgba.hpp
+[129.459s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_color_detect_param.hpp
+[129.459s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_pose2_d.hpp
+[129.459s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.459s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__struct.hpp
+[129.460s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__builder.hpp
+[129.460s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__traits.hpp
+[129.460s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.hpp
+[129.460s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__traits.hpp
+[129.461s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__struct.hpp
+[129.461s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.hpp
+[129.461s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__builder.hpp
+[129.461s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__builder.hpp
+[129.461s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__traits.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__builder.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__traits.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__struct.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.hpp
+[129.462s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__struct.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__builder.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__traits.hpp
+[129.463s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__traits.hpp
+[129.464s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__struct.hpp
+[129.464s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.hpp
+[129.464s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__traits.hpp
+[129.464s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__builder.hpp
+[129.464s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.hpp
+[129.465s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__struct.hpp
+[129.465s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__builder.hpp
+[129.465s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__traits.hpp
+[129.465s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__struct.hpp
+[129.465s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__struct.hpp
+[129.466s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__struct.hpp
+[129.466s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__traits.hpp
+[129.466s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__builder.hpp
+[129.466s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__struct.hpp
+[129.467s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__builder.hpp
+[129.467s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__traits.hpp
+[129.467s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.hpp
+[129.467s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__struct.hpp
+[129.467s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__struct.hpp
+[129.468s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.hpp
+[129.468s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.hpp
+[129.468s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__traits.hpp
+[129.468s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__builder.hpp
+[129.469s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__struct.hpp
+[129.469s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.hpp
+[129.469s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__builder.hpp
+[129.469s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__traits.hpp
+[129.469s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__builder.hpp
+[129.470s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__traits.hpp
+[129.470s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__builder.hpp
+[129.470s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/get_pose.hpp
+[129.470s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_pose.hpp
+[129.470s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_int64.hpp
+[129.471s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_string_list.hpp
+[129.471s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_float64_list.hpp
+[129.471s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/set_circle_roi.hpp
+[129.471s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.471s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.472s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[129.472s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.472s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_fastrtps_cpp.hpp
+[129.472s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[129.472s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_fastrtps_cpp.hpp
+[129.472s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_fastrtps_cpp.hpp
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_fastrtps_cpp.hpp
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/dds_fastrtps
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_fastrtps_cpp.hpp
+[129.473s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_fastrtps_cpp.hpp
+[129.474s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_fastrtps_cpp.hpp
+[129.474s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_fastrtps_cpp.hpp
+[129.474s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.474s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.474s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[129.474s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_fastrtps_cpp.hpp
+[129.475s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_fastrtps_cpp.hpp
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_fastrtps_cpp.hpp
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/dds_fastrtps
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_fastrtps_cpp.hpp
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_fastrtps_cpp.hpp
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[129.476s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_fastrtps_cpp.hpp
+[129.477s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so
+[129.481s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[129.482s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.482s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.482s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[129.482s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.482s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_introspection_c.h
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.c
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_introspection_c.h
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.c
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.c
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_introspection_c.h
+[129.483s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_introspection_c.h
+[129.484s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_introspection_c.h
+[129.484s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.c
+[129.484s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.c
+[129.484s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.c
+[129.484s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_introspection_c.h
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_introspection_c.h
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_introspection_c.h
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.c
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_introspection_c.h
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.c
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.c
+[129.485s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.c
+[129.486s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_introspection_c.h
+[129.486s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.c
+[129.486s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.486s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.486s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.c
+[129.487s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.c
+[129.487s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.c
+[129.487s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.c
+[129.487s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_introspection_c.h
+[129.487s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_introspection_c.h
+[129.488s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.c
+[129.488s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.c
+[129.488s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_introspection_c.h
+[129.488s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_introspection_c.h
+[129.488s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_introspection_c.h
+[129.489s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.c
+[129.489s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.c
+[129.489s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_introspection_c.h
+[129.489s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_introspection_c.h
+[129.489s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.c
+[129.490s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_introspection_c.h
+[129.490s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.c
+[129.490s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_introspection_c.h
+[129.490s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_introspection_c.h
+[129.491s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.c
+[129.491s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.c
+[129.491s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_introspection_c.h
+[129.491s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_introspection_c.h
+[129.491s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_introspection_c.h
+[129.492s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.c
+[129.492s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so
+[129.494s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so" to ""
+[129.494s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so
+[129.495s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so" to ""
+[129.495s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces
+[129.495s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg
+[129.495s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail
+[129.496s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_introspection_cpp.hpp
+[129.496s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.cpp
+[129.496s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_introspection_cpp.hpp
+[129.496s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.cpp
+[129.496s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.cpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.cpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_introspection_cpp.hpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_introspection_cpp.hpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.cpp
+[129.497s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_introspection_cpp.hpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.cpp
+[129.498s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_introspection_cpp.hpp
+[129.499s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_introspection_cpp.hpp
+[129.499s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_introspection_cpp.hpp
+[129.499s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_introspection_cpp.hpp
+[129.499s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv
+[129.499s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail
+[129.499s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_introspection_cpp.hpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.cpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.cpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.cpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.cpp
+[129.500s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_introspection_cpp.hpp
+[129.501s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_introspection_cpp.hpp
+[129.501s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.cpp
+[129.501s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.cpp
+[129.501s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_introspection_cpp.hpp
+[129.502s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.cpp
+[129.502s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_introspection_cpp.hpp
+[129.502s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_introspection_cpp.hpp
+[129.502s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_introspection_cpp.hpp
+[129.502s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.cpp
+[129.503s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.cpp
+[129.503s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_introspection_cpp.hpp
+[129.503s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.cpp
+[129.503s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.cpp
+[129.504s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.cpp
+[129.504s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.cpp
+[129.504s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_introspection_cpp.hpp
+[129.504s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_introspection_cpp.hpp
+[129.504s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_introspection_cpp.hpp
+[129.505s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_introspection_cpp.hpp
+[129.505s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so
+[129.510s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[129.510s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so
+[129.513s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so" to ""
+[129.513s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/pythonpath.sh
+[129.513s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/pythonpath.dsv
+[129.513s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info
+[129.513s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[129.514s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[129.514s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[129.514s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[129.514s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces
+[129.514s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_colors_info_s.c
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pose2_d.py
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_objects_info.py
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_colors_info.py
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_object_info.py
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_line_roi.py
+[129.515s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_point2_d_s.c
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pose2_d_s.c
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/__init__.py
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_detect.py
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_detect_s.c
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_info_s.c
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_info.py
+[129.516s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pixel_position_s.c
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pixel_position.py
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_roi_s.c
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_object_info_s.c
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_roi.py
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_line_roi_s.c
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_point2_d.py
+[129.517s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_points.py
+[129.518s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_objects_info_s.c
+[129.518s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_points_s.c
+[129.518s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/__init__.py
+[129.518s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so
+[129.519s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so
+[129.519s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv
+[129.519s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64_list.py
+[129.519s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_point_s.c
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_rgba_s.c
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_line_roi.py
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_line_roi_s.c
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_rgba.py
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string_list.py
+[129.520s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_detect_param.py
+[129.521s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/__init__.py
+[129.521s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_get_pose_s.c
+[129.521s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_int64.py
+[129.521s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose2_d.py
+[129.522s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose2_d_s.c
+[129.522s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_detect_param_s.c
+[129.522s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string_s.c
+[129.522s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string_list_s.c
+[129.522s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_point.py
+[129.523s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose_s.c
+[129.523s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_get_pose.py
+[129.523s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string.py
+[129.523s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_circle_roi_s.c
+[129.523s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_int64_s.c
+[129.524s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64.py
+[129.524s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_circle_roi.py
+[129.524s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64_list_s.c
+[129.524s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose.py
+[129.524s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64_s.c
+[129.525s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[129.525s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[129.526s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so
+[129.526s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c
+[129.693s] Listing '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces'...
+[129.693s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/__init__.py'...
+[129.693s] Listing '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg'...
+[129.694s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/__init__.py'...
+[129.694s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_detect.py'...
+[129.694s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_color_info.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_colors_info.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_line_roi.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_object_info.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_objects_info.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pixel_position.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_point2_d.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_points.py'...
+[129.695s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_pose2_d.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_roi.py'...
+[129.696s] Listing '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/__init__.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_get_pose.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_circle_roi.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_detect_param.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_color_rgba.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64.py'...
+[129.696s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_float64_list.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_int64.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_line_roi.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_point.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_pose2_d.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string.py'...
+[129.697s] Compiling '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/srv/_set_string_list.py'...
+[129.713s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so
+[129.713s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[129.714s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so
+[129.715s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[129.715s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so
+[129.716s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so" to ""
+[129.717s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_generator_py.so
+[129.718s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/interfaces/lib/libinterfaces__rosidl_generator_py.so" to ""
+[129.719s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorDetect.idl
+[129.719s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorInfo.idl
+[129.719s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorsInfo.idl
+[129.719s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/LineROI.idl
+[129.720s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectInfo.idl
+[129.720s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectsInfo.idl
+[129.720s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/PixelPosition.idl
+[129.721s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Point2D.idl
+[129.721s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Points.idl
+[129.721s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Pose2D.idl
+[129.721s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ROI.idl
+[129.722s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/GetPose.idl
+[129.722s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetCircleROI.idl
+[129.722s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorDetectParam.idl
+[129.723s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorRGBA.idl
+[129.723s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64List.idl
+[129.723s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64.idl
+[129.724s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetInt64.idl
+[129.724s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetLineROI.idl
+[129.724s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPoint.idl
+[129.724s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose2D.idl
+[129.725s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose.idl
+[129.725s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetStringList.idl
+[129.725s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetString.idl
+[129.726s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorDetect.msg
+[129.726s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorInfo.msg
+[129.726s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ColorsInfo.msg
+[129.727s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/LineROI.msg
+[129.727s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectInfo.msg
+[129.727s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ObjectsInfo.msg
+[129.728s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/PixelPosition.msg
+[129.728s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Point2D.msg
+[129.728s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Points.msg
+[129.729s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/Pose2D.msg
+[129.729s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/msg/ROI.msg
+[129.729s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/GetPose.srv
+[129.729s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetCircleROI.srv
+[129.730s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorDetectParam.srv
+[129.730s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetColorRGBA.srv
+[129.730s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64List.srv
+[129.730s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetFloat64.srv
+[129.731s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetInt64.srv
+[129.731s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetLineROI.srv
+[129.731s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPoint.srv
+[129.732s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose2D.srv
+[129.732s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetPose.srv
+[129.732s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetStringList.srv
+[129.733s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/srv/SetString.srv
+[129.733s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/mapping_rules.yaml
+[129.733s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces
+[129.734s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces
+[129.734s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/ament_prefix_path.sh
+[129.734s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv
+[129.735s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/path.sh
+[129.735s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/environment/path.dsv
+[129.735s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/local_setup.bash
+[129.735s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/local_setup.sh
+[129.736s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/local_setup.zsh
+[129.736s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/local_setup.dsv
+[129.736s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.dsv
+[129.736s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/ament_index/resource_index/packages/interfaces
+[129.737s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake
+[129.737s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake
+[129.738s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[129.738s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[129.738s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake
+[129.738s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[129.739s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[129.740s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake
+[129.740s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[129.740s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake
+[129.741s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[129.741s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[129.741s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[129.742s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake
+[129.742s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[129.742s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake
+[129.743s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[129.743s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake
+[129.744s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[129.744s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[129.744s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[129.745s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[129.745s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[129.745s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[129.746s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake
+[129.746s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake
+[129.746s] -- Installing: /home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.xml
+[129.752s] Invoked command in '/home/ubuntu/ros2_ws/src/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/interfaces

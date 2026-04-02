@@ -1,0 +1,24 @@
+[2.197s] Invoking command in '/home/ubuntu/ros2_ws/src/peripherals': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/peripherals build --build-base /home/ubuntu/ros2_ws/src/build/peripherals/build install --record /home/ubuntu/ros2_ws/src/build/peripherals/install.log --single-version-externally-managed install_data
+[3.180s] running egg_info
+[3.214s] writing ../build/peripherals/peripherals.egg-info/PKG-INFO
+[3.215s] writing dependency_links to ../build/peripherals/peripherals.egg-info/dependency_links.txt
+[3.215s] writing entry points to ../build/peripherals/peripherals.egg-info/entry_points.txt
+[3.215s] writing requirements to ../build/peripherals/peripherals.egg-info/requires.txt
+[3.215s] writing top-level names to ../build/peripherals/peripherals.egg-info/top_level.txt
+[3.281s] reading manifest file '../build/peripherals/peripherals.egg-info/SOURCES.txt'
+[3.283s] writing manifest file '../build/peripherals/peripherals.egg-info/SOURCES.txt'
+[3.283s] running build
+[3.284s] running build_py
+[3.288s] running install
+[3.298s] running install_lib
+[3.346s] running install_data
+[3.349s] running install_egg_info
+[3.400s] removing '/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals-0.0.0-py3.12.egg-info' (and everything under it)
+[3.401s] Copying ../build/peripherals/peripherals.egg-info to /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals-0.0.0-py3.12.egg-info
+[3.405s] running install_scripts
+[3.926s] Installing joystick_control script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+[3.927s] Installing sonar_controller script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+[3.927s] Installing teleop_key_control script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+[3.927s] Installing tf_broadcaster_imu script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+[3.931s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/peripherals/install.log'
+[4.853s] Invoked command in '/home/ubuntu/ros2_ws/src/peripherals' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/peripherals build --build-base /home/ubuntu/ros2_ws/src/build/peripherals/build install --record /home/ubuntu/ros2_ws/src/build/peripherals/install.log --single-version-externally-managed install_data

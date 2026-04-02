@@ -1,0 +1,76 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "large_models_msgs/srv/SetTransportObject_Request",
+      "fields": [
+        {
+          "name": "data",
+          "type": {
+            "type_id": 145,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "large_models_msgs/msg/Transport"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "large_models_msgs/msg/Transport",
+        "fields": [
+          {
+            "name": "action",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "object_name",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "position",
+            "type": {
+              "type_id": 154,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "offset",
+            "type": {
+              "type_id": 154,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "large_models_msgs/srv/SetTransportObject_Request",
+      "hash_string": "RIHS01_b6490dd51d4d1b3a94e36bc3f8812dc30a6a9ccd231fba39ed5b28ae80ad4f25"
+    },
+    {
+      "type_name": "large_models_msgs/msg/Transport",
+      "hash_string": "RIHS01_240ad2761f48df6d593c670f87aa622d87fc9fbc784c59b6fb9da0cbcc83d112"
+    }
+  ]
+}

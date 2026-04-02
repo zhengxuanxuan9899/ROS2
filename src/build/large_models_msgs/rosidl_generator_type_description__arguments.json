@@ -1,0 +1,22 @@
+{
+  "package_name": "large_models_msgs",
+  "output_dir": "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_generator_type_description/large_models_msgs",
+  "idl_tuples": [
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:msg/AgentResult.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:msg/Transport.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetString.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetModel.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetContent.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetInt32.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetBox.idl",
+    "/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetTransportObject.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "std_srvs:/opt/ros/jazzy/share/std_srvs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "sensor_msgs:/opt/ros/jazzy/share/sensor_msgs",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs"
+  ]
+}

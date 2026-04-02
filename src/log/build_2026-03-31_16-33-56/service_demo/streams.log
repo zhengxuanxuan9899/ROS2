@@ -1,0 +1,22 @@
+[5.634s] Invoking command in '/home/ubuntu/ros2_ws/src/service_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data
+[8.015s] running egg_info
+[8.161s] writing ../build/service_demo/service_demo.egg-info/PKG-INFO
+[8.177s] writing dependency_links to ../build/service_demo/service_demo.egg-info/dependency_links.txt
+[8.178s] writing entry points to ../build/service_demo/service_demo.egg-info/entry_points.txt
+[8.180s] writing requirements to ../build/service_demo/service_demo.egg-info/requires.txt
+[8.187s] writing top-level names to ../build/service_demo/service_demo.egg-info/top_level.txt
+[8.544s] reading manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+[8.562s] writing manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+[8.564s] running build
+[8.565s] running build_py
+[8.566s] running install
+[8.588s] running install_lib
+[8.746s] running install_data
+[8.746s] running install_egg_info
+[8.955s] removing '/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo-0.0.0-py3.12.egg-info' (and everything under it)
+[8.971s] Copying ../build/service_demo/service_demo.egg-info to /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo-0.0.0-py3.12.egg-info
+[8.979s] running install_scripts
+[10.179s] Installing service_client script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+[10.184s] Installing service_server script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+[10.185s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/service_demo/install.log'
+[10.855s] Invoked command in '/home/ubuntu/ros2_ws/src/service_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data

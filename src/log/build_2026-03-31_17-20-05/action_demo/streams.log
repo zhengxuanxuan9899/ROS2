@@ -1,0 +1,22 @@
+[3.192s] Invoking command in '/home/ubuntu/ros2_ws/src/action_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data
+[3.737s] running egg_info
+[3.776s] writing ../build/action_demo/action_demo.egg-info/PKG-INFO
+[3.778s] writing dependency_links to ../build/action_demo/action_demo.egg-info/dependency_links.txt
+[3.781s] writing entry points to ../build/action_demo/action_demo.egg-info/entry_points.txt
+[3.782s] writing requirements to ../build/action_demo/action_demo.egg-info/requires.txt
+[3.783s] writing top-level names to ../build/action_demo/action_demo.egg-info/top_level.txt
+[3.853s] reading manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+[3.855s] writing manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+[3.855s] running build
+[3.855s] running build_py
+[3.857s] running install
+[3.868s] running install_lib
+[3.901s] running install_data
+[3.902s] running install_egg_info
+[3.941s] removing '/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo-0.0.0-py3.12.egg-info' (and everything under it)
+[3.941s] Copying ../build/action_demo/action_demo.egg-info to /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo-0.0.0-py3.12.egg-info
+[3.941s] running install_scripts
+[4.248s] Installing action_client script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+[4.252s] Installing action_server script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+[4.252s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/action_demo/install.log'
+[4.878s] Invoked command in '/home/ubuntu/ros2_ws/src/action_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data

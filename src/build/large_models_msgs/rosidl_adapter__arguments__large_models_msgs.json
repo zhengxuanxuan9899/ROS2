@@ -1,0 +1,13 @@
+{
+  "package_name": "large_models_msgs",
+  "non_idl_tuples": [
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:msg/AgentResult.msg",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:msg/Transport.msg",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetString.srv",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetModel.srv",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetContent.srv",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetInt32.srv",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetBox.srv",
+    "/home/ubuntu/ros2_ws/src/large_models_msgs:srv/SetTransportObject.srv"
+  ]
+}

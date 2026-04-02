@@ -1,0 +1,1149 @@
+[0.163s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.164s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb11a3a40>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb1388140>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb1388140>>, mixin_verb=('build',))
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.222s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/ros2_ws/src'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extension 'colcon_pkg'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extensions ['colcon_meta']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extension 'colcon_meta'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extensions ['ros']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(DDS_qos_demo) by extension 'ros'
+[0.267s] DEBUG:colcon.colcon_core.package_identification:Package 'DDS_qos_demo' with type 'ros.ament_python' and name 'DDS_qos_demo'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extension 'ignore_ament_install'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extensions ['colcon_pkg']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extension 'colcon_pkg'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extensions ['colcon_meta']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extension 'colcon_meta'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extensions ['ros']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(action_demo) by extension 'ros'
+[0.268s] DEBUG:colcon.colcon_core.package_identification:Package 'action_demo' with type 'ros.ament_python' and name 'action_demo'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extension 'ignore'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extension 'ignore_ament_install'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extensions ['colcon_pkg']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extension 'colcon_pkg'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extensions ['colcon_meta']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(app) by extension 'ros'
+[0.269s] DEBUG:colcon.colcon_core.package_identification:Package 'app' with type 'ros.ament_python' and name 'app'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extension 'ignore'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extension 'ignore_ament_install'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extensions ['colcon_pkg']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extension 'colcon_pkg'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extensions ['colcon_meta']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extension 'colcon_meta'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extensions ['ros']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(bringup) by extension 'ros'
+[0.270s] DEBUG:colcon.colcon_core.package_identification:Package 'bringup' with type 'ros.ament_python' and name 'bringup'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extensions ['colcon_meta']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extension 'colcon_meta'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extensions ['ros']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(demo_interfaces) by extension 'ros'
+[0.272s] DEBUG:colcon.colcon_core.package_identification:Package 'demo_interfaces' with type 'ros.ament_cmake' and name 'demo_interfaces'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'ros'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['cmake', 'python']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'cmake'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'python'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extensions ['python_setup_py']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver) by extension 'python_setup_py'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extension 'ignore_ament_install'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extensions ['colcon_pkg']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extension 'colcon_pkg'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extensions ['colcon_meta']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extension 'colcon_meta'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extensions ['ros']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/controller) by extension 'ros'
+[0.274s] DEBUG:colcon.colcon_core.package_identification:Package 'driver/controller' with type 'ros.ament_python' and name 'controller'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extension 'ignore_ament_install'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extensions ['colcon_pkg']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extension 'colcon_pkg'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extensions ['colcon_meta']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extension 'colcon_meta'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extensions ['ros']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller) by extension 'ros'
+[0.275s] DEBUG:colcon.colcon_core.package_identification:Package 'driver/ros_robot_controller' with type 'ros.ament_python' and name 'ros_robot_controller'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extension 'ignore_ament_install'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extensions ['colcon_pkg']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extension 'colcon_pkg'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extensions ['colcon_meta']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extension 'colcon_meta'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extensions ['ros']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/ros_robot_controller_msgs) by extension 'ros'
+[0.276s] DEBUG:colcon.colcon_core.package_identification:Package 'driver/ros_robot_controller_msgs' with type 'ros.ament_cmake' and name 'ros_robot_controller_msgs'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extensions ['colcon_meta']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extension 'colcon_meta'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extensions ['ros']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(driver/sdk) by extension 'ros'
+[0.277s] DEBUG:colcon.colcon_core.package_identification:Package 'driver/sdk' with type 'ros.ament_python' and name 'sdk'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(example) by extension 'ros'
+[0.278s] DEBUG:colcon.colcon_core.package_identification:Package 'example' with type 'ros.ament_python' and name 'example'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(hello_world_demo) by extension 'ros'
+[0.279s] DEBUG:colcon.colcon_core.package_identification:Package 'hello_world_demo' with type 'ros.ament_python' and name 'hello_world_demo'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(large_models) by extension 'ros'
+[0.282s] DEBUG:colcon.colcon_core.package_identification:Package 'large_models' with type 'ros.ament_python' and name 'large_models'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extension 'colcon_pkg'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extensions ['colcon_meta']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extension 'colcon_meta'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(large_models_msgs) by extension 'ros'
+[0.283s] DEBUG:colcon.colcon_core.package_identification:Package 'large_models_msgs' with type 'ros.ament_cmake' and name 'large_models_msgs'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(launch_demo) by extension 'ros'
+[0.284s] DEBUG:colcon.colcon_core.package_identification:Package 'launch_demo' with type 'ros.ament_python' and name 'launch_demo'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extensions ['colcon_pkg']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extension 'colcon_pkg'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extensions ['colcon_meta']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extension 'colcon_meta'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extensions ['ros']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(param_demo) by extension 'ros'
+[0.285s] DEBUG:colcon.colcon_core.package_identification:Package 'param_demo' with type 'ros.ament_python' and name 'param_demo'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extensions ['ignore', 'ignore_ament_install']
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extension 'ignore'
+[0.285s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extensions ['colcon_meta']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extension 'colcon_meta'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(peripherals) by extension 'ros'
+[0.286s] DEBUG:colcon.colcon_core.package_identification:Package 'peripherals' with type 'ros.ament_python' and name 'peripherals'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extension 'ignore'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extension 'ignore_ament_install'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extensions ['colcon_pkg']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extension 'colcon_pkg'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extensions ['colcon_meta']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extension 'colcon_meta'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extensions ['ros']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(service_demo) by extension 'ros'
+[0.287s] DEBUG:colcon.colcon_core.package_identification:Package 'service_demo' with type 'ros.ament_python' and name 'service_demo'
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.287s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extension 'ignore'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extension 'ignore_ament_install'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extensions ['colcon_pkg']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extension 'colcon_pkg'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extensions ['colcon_meta']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extension 'colcon_meta'
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extensions ['ros']
+[0.288s] Level 1:colcon.colcon_core.package_identification:_identify(topic_demo) by extension 'ros'
+[0.288s] DEBUG:colcon.colcon_core.package_identification:Package 'topic_demo' with type 'ros.ament_python' and name 'topic_demo'
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.320s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.323s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/ubuntu/ros2_ws/install
+[0.325s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /home/ubuntu/ros2_ws/src/install
+[0.334s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 295 installed packages in /opt/ros/jazzy
+[0.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_target' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.402s] Level 5:colcon.colcon_core.verb:set package 'DDS_qos_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.402s] DEBUG:colcon.colcon_core.verb:Building package 'DDS_qos_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/DDS_qos_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/DDS_qos_demo', 'symlink_install': False, 'test_result_base': None}
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_target' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'action_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.403s] DEBUG:colcon.colcon_core.verb:Building package 'action_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/action_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/action_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/action_demo', 'symlink_install': False, 'test_result_base': None}
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_args' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_target' from command line to 'None'
+[0.403s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_clean_first' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_force_configure' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'ament_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.404s] DEBUG:colcon.colcon_core.verb:Building package 'app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/app', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/app', 'symlink_install': False, 'test_result_base': None}
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_target' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.404s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.404s] DEBUG:colcon.colcon_core.verb:Building package 'bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/bringup', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/bringup', 'symlink_install': False, 'test_result_base': None}
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.405s] DEBUG:colcon.colcon_core.verb:Building package 'controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/controller', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/driver/controller', 'symlink_install': False, 'test_result_base': None}
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.405s] Level 5:colcon.colcon_core.verb:set package 'demo_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.405s] DEBUG:colcon.colcon_core.verb:Building package 'demo_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/demo_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/demo_interfaces', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/demo_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_target' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_clean_cache' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_clean_first' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'cmake_force_configure' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'ament_cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'catkin_cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.406s] DEBUG:colcon.colcon_core.verb:Building package 'example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/example', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/example', 'symlink_install': False, 'test_result_base': None}
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_target' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.406s] Level 5:colcon.colcon_core.verb:set package 'hello_world_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.406s] DEBUG:colcon.colcon_core.verb:Building package 'hello_world_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/hello_world_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/hello_world_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/hello_world_demo', 'symlink_install': False, 'test_result_base': None}
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.407s] DEBUG:colcon.colcon_core.verb:Building package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/interfaces', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_target' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_clean_cache' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_clean_first' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'cmake_force_configure' from command line to 'False'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'ament_cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'catkin_cmake_args' from command line to 'None'
+[0.407s] Level 5:colcon.colcon_core.verb:set package 'large_models' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.407s] DEBUG:colcon.colcon_core.verb:Building package 'large_models' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/large_models', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/large_models', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/large_models', 'symlink_install': False, 'test_result_base': None}
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_target' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'large_models_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.408s] DEBUG:colcon.colcon_core.verb:Building package 'large_models_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/large_models_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/large_models_msgs', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/large_models_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_target' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.408s] Level 5:colcon.colcon_core.verb:set package 'launch_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.408s] DEBUG:colcon.colcon_core.verb:Building package 'launch_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/launch_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/launch_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/launch_demo', 'symlink_install': False, 'test_result_base': None}
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_target' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'param_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.409s] DEBUG:colcon.colcon_core.verb:Building package 'param_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/param_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/param_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/param_demo', 'symlink_install': False, 'test_result_base': None}
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_target' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_clean_cache' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_clean_first' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_force_configure' from command line to 'False'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'ament_cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'catkin_cmake_args' from command line to 'None'
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.409s] DEBUG:colcon.colcon_core.verb:Building package 'peripherals' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/peripherals', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/peripherals', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/peripherals', 'symlink_install': False, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'ros_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/ros_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/ros_robot_controller', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller', 'symlink_install': False, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'ros_robot_controller_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/sdk', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/driver/sdk', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'service_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'service_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/service_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/service_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/service_demo', 'symlink_install': False, 'test_result_base': None}
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'topic_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'topic_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/ros2_ws/src/build/topic_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/ros2_ws/src/install/topic_demo', 'merge_install': False, 'path': '/home/ubuntu/ros2_ws/src/topic_demo', 'symlink_install': False, 'test_result_base': None}
+[0.412s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.413s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.414s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/DDS_qos_demo' with build type 'ament_python'
+[0.414s] Level 1:colcon.colcon_core.shell:create_environment_hook('DDS_qos_demo', 'ament_prefix_path')
+[0.418s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/ament_prefix_path.ps1'
+[0.419s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/ament_prefix_path.dsv'
+[0.420s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/ament_prefix_path.sh'
+[0.421s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.421s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.428s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/action_demo' with build type 'ament_python'
+[0.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_demo', 'ament_prefix_path')
+[0.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/ament_prefix_path.ps1'
+[0.430s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/ament_prefix_path.dsv'
+[0.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/ament_prefix_path.sh'
+[0.432s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.432s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.439s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/app' with build type 'ament_python'
+[0.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('app', 'ament_prefix_path')
+[0.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/ament_prefix_path.ps1'
+[0.440s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/ament_prefix_path.dsv'
+[0.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/ament_prefix_path.sh'
+[0.442s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.442s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.449s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/bringup' with build type 'ament_python'
+[0.450s] Level 1:colcon.colcon_core.shell:create_environment_hook('bringup', 'ament_prefix_path')
+[0.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/ament_prefix_path.ps1'
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/ament_prefix_path.dsv'
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/ament_prefix_path.sh'
+[0.452s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.452s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.823s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/DDS_qos_demo'
+[0.823s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.823s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.205s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/action_demo'
+[1.206s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.206s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.581s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/app'
+[1.581s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.581s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.960s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/bringup'
+[1.961s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.961s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.448s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/bringup build --build-base /home/ubuntu/ros2_ws/src/build/bringup/build install --record /home/ubuntu/ros2_ws/src/build/bringup/install.log --single-version-externally-managed install_data
+[3.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/action_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data
+[3.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data
+[3.700s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/app': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data
+[4.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/bringup build --build-base /home/ubuntu/ros2_ws/src/build/bringup/build install --record /home/ubuntu/ros2_ws/src/build/bringup/install.log --single-version-externally-managed install_data
+[4.758s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup' for CMake module files
+[4.759s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup' for CMake config files
+[4.760s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup/lib'
+[4.761s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup/bin'
+[4.761s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup/lib/pkgconfig/bringup.pc'
+[4.761s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages'
+[4.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('bringup', 'pythonpath')
+[4.762s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/pythonpath.ps1'
+[4.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/pythonpath.dsv'
+[4.765s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/hook/pythonpath.sh'
+[4.768s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/bringup/bin'
+[4.769s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bringup)
+[4.769s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/package.ps1'
+[4.771s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/package.dsv'
+[4.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/package.sh'
+[4.775s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/package.bash'
+[4.777s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/bringup/share/bringup/package.zsh'
+[4.779s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/bringup/share/colcon-core/packages/bringup)
+[4.780s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/driver/controller' with build type 'ament_python'
+[4.781s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'ament_prefix_path')
+[4.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/ament_prefix_path.ps1'
+[4.783s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/ament_prefix_path.dsv'
+[4.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/ament_prefix_path.sh'
+[4.788s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.788s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.305s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/driver/controller'
+[5.306s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.306s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.314s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo' for CMake module files
+[5.315s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/action_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data
+[5.315s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo' for CMake config files
+[5.316s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo/lib'
+[5.316s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo/bin'
+[5.316s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo/lib/pkgconfig/action_demo.pc'
+[5.317s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages'
+[5.317s] Level 1:colcon.colcon_core.shell:create_environment_hook('action_demo', 'pythonpath')
+[5.317s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/pythonpath.ps1'
+[5.318s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/pythonpath.dsv'
+[5.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/hook/pythonpath.sh'
+[5.322s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/action_demo/bin'
+[5.322s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(action_demo)
+[5.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/package.ps1'
+[5.323s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/package.dsv'
+[5.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/package.sh'
+[5.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/package.bash'
+[5.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo/package.zsh'
+[5.337s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/action_demo/share/colcon-core/packages/action_demo)
+[5.338s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo' for CMake module files
+[5.340s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo' for CMake config files
+[5.340s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data
+[5.341s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib'
+[5.341s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/bin'
+[5.341s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/pkgconfig/DDS_qos_demo.pc'
+[5.342s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages'
+[5.342s] Level 1:colcon.colcon_core.shell:create_environment_hook('DDS_qos_demo', 'pythonpath')
+[5.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/pythonpath.ps1'
+[5.343s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/pythonpath.dsv'
+[5.344s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/hook/pythonpath.sh'
+[5.345s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/bin'
+[5.345s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(DDS_qos_demo)
+[5.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/package.ps1'
+[5.346s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/package.dsv'
+[5.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/package.sh'
+[5.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/package.bash'
+[5.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo/package.zsh'
+[5.349s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/colcon-core/packages/DDS_qos_demo)
+[5.349s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app' for CMake module files
+[5.351s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app' for CMake config files
+[5.351s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/app' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data
+[5.352s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app/lib'
+[5.352s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app/bin'
+[5.352s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app/lib/pkgconfig/app.pc'
+[5.353s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages'
+[5.353s] Level 1:colcon.colcon_core.shell:create_environment_hook('app', 'pythonpath')
+[5.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/pythonpath.ps1'
+[5.354s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/pythonpath.dsv'
+[5.355s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/app/share/app/hook/pythonpath.sh'
+[5.356s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/app/bin'
+[5.356s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(app)
+[5.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/app/share/app/package.ps1'
+[5.357s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/app/share/app/package.dsv'
+[5.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/app/share/app/package.sh'
+[5.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/app/share/app/package.bash'
+[5.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/app/share/app/package.zsh'
+[5.359s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/app/share/colcon-core/packages/app)
+[5.360s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/ros2_ws/src/demo_interfaces' with build type 'ament_cmake'
+[5.360s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/ros2_ws/src/demo_interfaces'
+[5.361s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.361s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.368s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/example' with build type 'ament_python'
+[5.368s] Level 1:colcon.colcon_core.shell:create_environment_hook('example', 'ament_prefix_path')
+[5.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/ament_prefix_path.ps1'
+[5.370s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/ament_prefix_path.dsv'
+[5.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/ament_prefix_path.sh'
+[5.371s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.371s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.378s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/hello_world_demo' with build type 'ament_python'
+[5.378s] Level 1:colcon.colcon_core.shell:create_environment_hook('hello_world_demo', 'ament_prefix_path')
+[5.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/ament_prefix_path.ps1'
+[5.380s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/ament_prefix_path.dsv'
+[5.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/ament_prefix_path.sh'
+[5.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.381s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.398s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/demo_interfaces -- -j4 -l4
+[6.079s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/example'
+[6.080s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.080s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.572s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/hello_world_demo'
+[6.572s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.572s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.590s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/demo_interfaces -- -j4 -l4
+[6.611s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/demo_interfaces
+[6.826s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_interfaces)
+[6.826s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces' for CMake module files
+[6.827s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces' for CMake config files
+[6.828s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/demo_interfaces
+[6.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'cmake_prefix_path')
+[6.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.ps1'
+[6.831s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.dsv'
+[6.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.sh'
+[6.835s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib'
+[6.835s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'ld_library_path_lib')
+[6.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.ps1'
+[6.838s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.dsv'
+[6.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.sh'
+[6.841s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/bin'
+[6.842s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/pkgconfig/demo_interfaces.pc'
+[6.843s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages'
+[6.843s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'pythonpath')
+[6.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.ps1'
+[6.845s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.dsv'
+[6.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.sh'
+[6.850s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/bin'
+[6.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.ps1'
+[6.854s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.dsv'
+[6.856s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.sh'
+[6.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.bash'
+[6.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.zsh'
+[6.862s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/colcon-core/packages/demo_interfaces)
+[6.866s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_interfaces)
+[6.867s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces' for CMake module files
+[6.868s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces' for CMake config files
+[6.869s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'cmake_prefix_path')
+[6.870s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.ps1'
+[6.871s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.dsv'
+[6.874s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/cmake_prefix_path.sh'
+[6.877s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib'
+[6.877s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'ld_library_path_lib')
+[6.878s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.ps1'
+[6.881s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.dsv'
+[6.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/ld_library_path_lib.sh'
+[6.884s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/bin'
+[6.884s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/pkgconfig/demo_interfaces.pc'
+[6.885s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages'
+[6.885s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_interfaces', 'pythonpath')
+[6.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.ps1'
+[6.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.dsv'
+[6.890s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/hook/pythonpath.sh'
+[6.894s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/demo_interfaces/bin'
+[6.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.ps1'
+[6.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.dsv'
+[6.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.sh'
+[6.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.bash'
+[6.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.zsh'
+[6.906s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/demo_interfaces/share/colcon-core/packages/demo_interfaces)
+[6.909s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/ros2_ws/src/interfaces' with build type 'ament_cmake'
+[6.909s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/ros2_ws/src/interfaces'
+[6.910s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.910s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.945s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/interfaces -- -j4 -l4
+[6.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/driver/controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/controller build --build-base /home/ubuntu/ros2_ws/src/build/controller/build install --record /home/ubuntu/ros2_ws/src/build/controller/install.log --single-version-externally-managed install_data
+[8.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/hello_world_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/hello_world_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/hello_world_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/hello_world_demo build --build-base /home/ubuntu/ros2_ws/src/build/hello_world_demo/build install --record /home/ubuntu/ros2_ws/src/build/hello_world_demo/install.log --single-version-externally-managed install_data
+[8.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/interfaces -- -j4 -l4
+[8.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/interfaces
+[8.624s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/example': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data
+[8.750s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[8.751s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces' for CMake module files
+[8.752s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces' for CMake config files
+[8.753s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[8.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[8.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/interfaces
+[8.758s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[8.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[8.768s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib'
+[8.769s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[8.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[8.772s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[8.777s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[8.778s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/bin'
+[8.782s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib/pkgconfig/interfaces.pc'
+[8.783s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages'
+[8.784s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'pythonpath')
+[8.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[8.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[8.788s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[8.794s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/bin'
+[8.795s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.ps1'
+[8.799s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.dsv'
+[8.801s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.sh'
+[8.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.bash'
+[8.806s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.zsh'
+[8.807s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/interfaces/share/colcon-core/packages/interfaces)
+[8.808s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[8.809s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces' for CMake module files
+[8.810s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces' for CMake config files
+[8.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[8.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[8.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[8.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[8.817s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib'
+[8.817s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[8.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[8.819s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[8.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[8.822s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/bin'
+[8.823s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib/pkgconfig/interfaces.pc'
+[8.824s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/lib/python3.12/site-packages'
+[8.824s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'pythonpath')
+[8.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[8.826s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[8.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[8.832s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/interfaces/bin'
+[8.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.ps1'
+[8.837s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.dsv'
+[8.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.sh'
+[8.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.bash'
+[8.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/interfaces/share/interfaces/package.zsh'
+[8.843s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/interfaces/share/colcon-core/packages/interfaces)
+[8.846s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/large_models' with build type 'ament_python'
+[8.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models', 'ament_prefix_path')
+[8.848s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/ament_prefix_path.ps1'
+[8.850s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/ament_prefix_path.dsv'
+[8.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/ament_prefix_path.sh'
+[8.855s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.855s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.314s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/large_models'
+[9.314s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.314s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.324s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller' for CMake module files
+[9.324s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller' for CMake config files
+[9.325s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller/lib'
+[9.325s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller/bin'
+[9.325s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller/lib/pkgconfig/controller.pc'
+[9.326s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller/lib/python3.12/site-packages'
+[9.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'pythonpath')
+[9.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/pythonpath.ps1'
+[9.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/driver/controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/controller build --build-base /home/ubuntu/ros2_ws/src/build/controller/build install --record /home/ubuntu/ros2_ws/src/build/controller/install.log --single-version-externally-managed install_data
+[9.328s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/pythonpath.dsv'
+[9.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/controller/share/controller/hook/pythonpath.sh'
+[9.329s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/controller/bin'
+[9.329s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[9.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/controller/share/controller/package.ps1'
+[9.331s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/controller/share/controller/package.dsv'
+[9.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/controller/share/controller/package.sh'
+[9.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/controller/share/controller/package.bash'
+[9.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/controller/share/controller/package.zsh'
+[9.334s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/controller/share/colcon-core/packages/controller)
+[9.335s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/ros2_ws/src/large_models_msgs' with build type 'ament_cmake'
+[9.335s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/ros2_ws/src/large_models_msgs'
+[9.336s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.336s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.358s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/large_models_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/large_models_msgs -- -j4 -l4
+[9.718s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo' for CMake module files
+[9.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/hello_world_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/hello_world_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/hello_world_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/hello_world_demo build --build-base /home/ubuntu/ros2_ws/src/build/hello_world_demo/build install --record /home/ubuntu/ros2_ws/src/build/hello_world_demo/install.log --single-version-externally-managed install_data
+[9.723s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo' for CMake config files
+[9.723s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo/lib'
+[9.724s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo/bin'
+[9.724s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo/lib/pkgconfig/hello_world_demo.pc'
+[9.724s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo/lib/python3.12/site-packages'
+[9.724s] Level 1:colcon.colcon_core.shell:create_environment_hook('hello_world_demo', 'pythonpath')
+[9.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/pythonpath.ps1'
+[9.734s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/pythonpath.dsv'
+[9.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/hook/pythonpath.sh'
+[9.747s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/hello_world_demo/bin'
+[9.747s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hello_world_demo)
+[9.748s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/package.ps1'
+[9.752s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/package.dsv'
+[9.753s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/package.sh'
+[9.754s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/package.bash'
+[9.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/hello_world_demo/package.zsh'
+[9.762s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/hello_world_demo/share/colcon-core/packages/hello_world_demo)
+[9.766s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/launch_demo' with build type 'ament_python'
+[9.766s] Level 1:colcon.colcon_core.shell:create_environment_hook('launch_demo', 'ament_prefix_path')
+[9.766s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/ament_prefix_path.ps1'
+[9.769s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/ament_prefix_path.dsv'
+[9.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/ament_prefix_path.sh'
+[9.775s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.775s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.647s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/launch_demo'
+[10.648s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.648s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.657s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example' for CMake module files
+[10.658s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/example' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data
+[10.658s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example' for CMake config files
+[10.660s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example/lib'
+[10.660s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example/bin'
+[10.660s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example/lib/pkgconfig/example.pc'
+[10.660s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages'
+[10.661s] Level 1:colcon.colcon_core.shell:create_environment_hook('example', 'pythonpath')
+[10.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/pythonpath.ps1'
+[10.662s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/pythonpath.dsv'
+[10.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/example/share/example/hook/pythonpath.sh'
+[10.663s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/example/bin'
+[10.663s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(example)
+[10.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/example/share/example/package.ps1'
+[10.664s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/example/share/example/package.dsv'
+[10.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/example/share/example/package.sh'
+[10.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/example/share/example/package.bash'
+[10.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/example/share/example/package.zsh'
+[10.666s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/example/share/colcon-core/packages/example)
+[10.667s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/param_demo' with build type 'ament_python'
+[10.668s] Level 1:colcon.colcon_core.shell:create_environment_hook('param_demo', 'ament_prefix_path')
+[10.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/ament_prefix_path.ps1'
+[10.669s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/ament_prefix_path.dsv'
+[10.669s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/ament_prefix_path.sh'
+[10.670s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.670s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.683s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/large_models_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/large_models_msgs -- -j4 -l4
+[10.686s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/large_models_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/large_models_msgs
+[11.253s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/param_demo'
+[11.254s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.266s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/large_models': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data
+[11.266s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(large_models_msgs)
+[11.267s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs' for CMake module files
+[11.269s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs' for CMake config files
+[11.268s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/large_models_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/large_models_msgs
+[11.270s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'cmake_prefix_path')
+[11.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.ps1'
+[11.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.dsv'
+[11.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.sh'
+[11.275s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib'
+[11.275s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'ld_library_path_lib')
+[11.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.ps1'
+[11.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.dsv'
+[11.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.sh'
+[11.278s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/bin'
+[11.279s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib/pkgconfig/large_models_msgs.pc'
+[11.279s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib/python3.12/site-packages'
+[11.279s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'pythonpath')
+[11.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.ps1'
+[11.280s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.dsv'
+[11.281s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.sh'
+[11.282s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/bin'
+[11.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.ps1'
+[11.284s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.dsv'
+[11.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.sh'
+[11.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.bash'
+[11.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.zsh'
+[11.287s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/colcon-core/packages/large_models_msgs)
+[11.288s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(large_models_msgs)
+[11.289s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs' for CMake module files
+[11.290s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs' for CMake config files
+[11.290s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'cmake_prefix_path')
+[11.291s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.ps1'
+[11.291s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.dsv'
+[11.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/cmake_prefix_path.sh'
+[11.293s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib'
+[11.293s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'ld_library_path_lib')
+[11.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.ps1'
+[11.294s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.dsv'
+[11.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/ld_library_path_lib.sh'
+[11.296s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/bin'
+[11.296s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib/pkgconfig/large_models_msgs.pc'
+[11.297s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/lib/python3.12/site-packages'
+[11.297s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models_msgs', 'pythonpath')
+[11.297s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.ps1'
+[11.298s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.dsv'
+[11.299s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/hook/pythonpath.sh'
+[11.300s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models_msgs/bin'
+[11.300s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.ps1'
+[11.301s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.dsv'
+[11.302s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.sh'
+[11.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.bash'
+[11.304s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/large_models_msgs/package.zsh'
+[11.304s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/large_models_msgs/share/colcon-core/packages/large_models_msgs)
+[11.306s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/peripherals' with build type 'ament_python'
+[11.306s] Level 1:colcon.colcon_core.shell:create_environment_hook('peripherals', 'ament_prefix_path')
+[11.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/ament_prefix_path.ps1'
+[11.308s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/ament_prefix_path.dsv'
+[11.309s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/ament_prefix_path.sh'
+[11.310s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.310s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.870s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/peripherals'
+[11.871s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.871s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.116s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/launch_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/launch_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/launch_demo build --build-base /home/ubuntu/ros2_ws/src/build/launch_demo/build install --record /home/ubuntu/ros2_ws/src/build/launch_demo/install.log --single-version-externally-managed install_data
+[12.579s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models' for CMake module files
+[12.580s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models' for CMake config files
+[12.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/large_models' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data
+[12.582s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models/lib'
+[12.582s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models/bin'
+[12.582s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models/lib/pkgconfig/large_models.pc'
+[12.583s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages'
+[12.583s] Level 1:colcon.colcon_core.shell:create_environment_hook('large_models', 'pythonpath')
+[12.583s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/pythonpath.ps1'
+[12.585s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/pythonpath.dsv'
+[12.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/hook/pythonpath.sh'
+[12.594s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/large_models/bin'
+[12.594s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(large_models)
+[12.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/package.ps1'
+[12.596s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/package.dsv'
+[12.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/package.sh'
+[12.600s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/package.bash'
+[12.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/large_models/share/large_models/package.zsh'
+[12.604s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/large_models/share/colcon-core/packages/large_models)
+[12.605s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller' with build type 'ament_python'
+[12.606s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller', 'ament_prefix_path')
+[12.606s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.ps1'
+[12.608s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.dsv'
+[12.608s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.sh'
+[12.610s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.610s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.265s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller'
+[13.266s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.266s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/param_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/param_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/param_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/param_demo build --build-base /home/ubuntu/ros2_ws/src/build/param_demo/build install --record /home/ubuntu/ros2_ws/src/build/param_demo/install.log --single-version-externally-managed install_data
+[13.373s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/peripherals': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/peripherals build --build-base /home/ubuntu/ros2_ws/src/build/peripherals/build install --record /home/ubuntu/ros2_ws/src/build/peripherals/install.log --single-version-externally-managed install_data
+[13.536s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo' for CMake module files
+[13.536s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo' for CMake config files
+[13.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/launch_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/launch_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/launch_demo build --build-base /home/ubuntu/ros2_ws/src/build/launch_demo/build install --record /home/ubuntu/ros2_ws/src/build/launch_demo/install.log --single-version-externally-managed install_data
+[13.538s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo/lib'
+[13.538s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo/bin'
+[13.539s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo/lib/pkgconfig/launch_demo.pc'
+[13.540s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages'
+[13.540s] Level 1:colcon.colcon_core.shell:create_environment_hook('launch_demo', 'pythonpath')
+[13.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/pythonpath.ps1'
+[13.542s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/pythonpath.dsv'
+[13.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/hook/pythonpath.sh'
+[13.551s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/launch_demo/bin'
+[13.551s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(launch_demo)
+[13.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/package.ps1'
+[13.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/package.dsv'
+[13.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/package.sh'
+[13.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/package.bash'
+[13.558s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/package.zsh'
+[13.558s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/launch_demo/share/colcon-core/packages/launch_demo)
+[13.561s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs' with build type 'ament_cmake'
+[13.562s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs'
+[13.563s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.563s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs -- -j4 -l4
+[14.906s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo' for CMake module files
+[14.906s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo' for CMake config files
+[14.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/param_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/param_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/param_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/param_demo build --build-base /home/ubuntu/ros2_ws/src/build/param_demo/build install --record /home/ubuntu/ros2_ws/src/build/param_demo/install.log --single-version-externally-managed install_data
+[14.910s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo/lib'
+[14.910s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo/bin'
+[14.910s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo/lib/pkgconfig/param_demo.pc'
+[14.911s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo/lib/python3.12/site-packages'
+[14.912s] Level 1:colcon.colcon_core.shell:create_environment_hook('param_demo', 'pythonpath')
+[14.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/pythonpath.ps1'
+[14.914s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/pythonpath.dsv'
+[14.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/hook/pythonpath.sh'
+[14.926s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/param_demo/bin'
+[14.927s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(param_demo)
+[14.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/package.ps1'
+[14.931s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/package.dsv'
+[14.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/package.sh'
+[14.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/package.bash'
+[14.941s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/param_demo/share/param_demo/package.zsh'
+[14.942s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/param_demo/share/colcon-core/packages/param_demo)
+[14.944s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/driver/sdk' with build type 'ament_python'
+[14.945s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdk', 'ament_prefix_path')
+[14.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/ament_prefix_path.ps1'
+[14.947s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/ament_prefix_path.dsv'
+[14.950s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/ament_prefix_path.sh'
+[14.953s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.954s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.497s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/driver/sdk'
+[15.497s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.497s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_robot_controller build --build-base /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build install --record /home/ubuntu/ros2_ws/src/build/ros_robot_controller/install.log --single-version-externally-managed install_data
+[15.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs -- -j4 -l4
+[15.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs
+[15.514s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals' for CMake module files
+[15.515s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals' for CMake config files
+[15.517s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals/lib'
+[15.517s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals/bin'
+[15.517s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals/lib/pkgconfig/peripherals.pc'
+[15.517s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages'
+[15.518s] Level 1:colcon.colcon_core.shell:create_environment_hook('peripherals', 'pythonpath')
+[15.519s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/pythonpath.ps1'
+[15.520s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/pythonpath.dsv'
+[15.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/peripherals' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/peripherals build --build-base /home/ubuntu/ros2_ws/src/build/peripherals/build install --record /home/ubuntu/ros2_ws/src/build/peripherals/install.log --single-version-externally-managed install_data
+[15.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/hook/pythonpath.sh'
+[15.522s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/peripherals/bin'
+[15.522s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(peripherals)
+[15.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/package.ps1'
+[15.524s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/package.dsv'
+[15.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/package.sh'
+[15.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/package.bash'
+[15.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/package.zsh'
+[15.527s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/peripherals/share/colcon-core/packages/peripherals)
+[15.528s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/service_demo' with build type 'ament_python'
+[15.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('service_demo', 'ament_prefix_path')
+[15.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/ament_prefix_path.ps1'
+[15.531s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/ament_prefix_path.dsv'
+[15.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/ament_prefix_path.sh'
+[15.535s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.537s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.121s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/service_demo'
+[16.122s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.122s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.133s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller_msgs)
+[16.135s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs' for CMake module files
+[16.136s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs' for CMake config files
+[16.136s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'cmake_prefix_path')
+[16.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.ps1'
+[16.134s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs
+[16.137s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.dsv'
+[16.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.sh'
+[16.139s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib'
+[16.139s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'ld_library_path_lib')
+[16.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.ps1'
+[16.140s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.dsv'
+[16.141s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.sh'
+[16.142s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/bin'
+[16.142s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/pkgconfig/ros_robot_controller_msgs.pc'
+[16.142s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages'
+[16.142s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'pythonpath')
+[16.143s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.ps1'
+[16.144s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.dsv'
+[16.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.sh'
+[16.146s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/bin'
+[16.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.ps1'
+[16.147s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv'
+[16.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.sh'
+[16.149s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.bash'
+[16.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.zsh'
+[16.153s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/colcon-core/packages/ros_robot_controller_msgs)
+[16.156s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller_msgs)
+[16.156s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs' for CMake module files
+[16.157s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs' for CMake config files
+[16.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'cmake_prefix_path')
+[16.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.ps1'
+[16.159s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.dsv'
+[16.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.sh'
+[16.161s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib'
+[16.161s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'ld_library_path_lib')
+[16.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.ps1'
+[16.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.dsv'
+[16.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.sh'
+[16.164s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/bin'
+[16.164s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/pkgconfig/ros_robot_controller_msgs.pc'
+[16.164s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages'
+[16.165s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'pythonpath')
+[16.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.ps1'
+[16.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.dsv'
+[16.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/pythonpath.sh'
+[16.169s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/bin'
+[16.169s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.ps1'
+[16.170s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv'
+[16.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.sh'
+[16.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.bash'
+[16.173s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.zsh'
+[16.174s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/colcon-core/packages/ros_robot_controller_msgs)
+[16.176s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/ros2_ws/src/topic_demo' with build type 'ament_python'
+[16.176s] Level 1:colcon.colcon_core.shell:create_environment_hook('topic_demo', 'ament_prefix_path')
+[16.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/ament_prefix_path.ps1'
+[16.179s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/ament_prefix_path.dsv'
+[16.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/ament_prefix_path.sh'
+[16.182s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.182s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.780s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/ros2_ws/src/topic_demo'
+[16.781s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.781s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.822s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller' for CMake module files
+[16.822s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller' for CMake config files
+[16.824s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_robot_controller build --build-base /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build install --record /home/ubuntu/ros2_ws/src/build/ros_robot_controller/install.log --single-version-externally-managed install_data
+[16.824s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib'
+[16.825s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/bin'
+[16.825s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/pkgconfig/ros_robot_controller.pc'
+[16.825s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages'
+[16.826s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller', 'pythonpath')
+[16.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.ps1'
+[16.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.dsv'
+[16.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.sh'
+[16.831s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/bin'
+[16.832s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller)
+[16.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/package.ps1'
+[16.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/package.dsv'
+[16.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/package.sh'
+[16.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/package.bash'
+[16.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/package.zsh'
+[16.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/colcon-core/packages/ros_robot_controller)
+[17.071s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/driver/sdk': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdk build --build-base /home/ubuntu/ros2_ws/src/build/sdk/build install --record /home/ubuntu/ros2_ws/src/build/sdk/install.log --single-version-externally-managed install_data
+[17.560s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/service_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data
+[18.006s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/ros2_ws/src/topic_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data
+[18.176s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk' for CMake module files
+[18.177s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/driver/sdk' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdk build --build-base /home/ubuntu/ros2_ws/src/build/sdk/build install --record /home/ubuntu/ros2_ws/src/build/sdk/install.log --single-version-externally-managed install_data
+[18.178s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk' for CMake config files
+[18.180s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk/lib'
+[18.180s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk/bin'
+[18.180s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk/lib/pkgconfig/sdk.pc'
+[18.181s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages'
+[18.181s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdk', 'pythonpath')
+[18.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/pythonpath.ps1'
+[18.182s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/pythonpath.dsv'
+[18.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/hook/pythonpath.sh'
+[18.186s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/sdk/bin'
+[18.186s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sdk)
+[18.186s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/package.ps1'
+[18.187s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/package.dsv'
+[18.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/package.sh'
+[18.190s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/package.bash'
+[18.191s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/sdk/share/sdk/package.zsh'
+[18.191s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/sdk/share/colcon-core/packages/sdk)
+[18.572s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo' for CMake module files
+[18.573s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo' for CMake config files
+[18.574s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo/lib'
+[18.574s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo/bin'
+[18.574s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo/lib/pkgconfig/service_demo.pc'
+[18.574s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages'
+[18.574s] Level 1:colcon.colcon_core.shell:create_environment_hook('service_demo', 'pythonpath')
+[18.574s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/pythonpath.ps1'
+[18.575s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/pythonpath.dsv'
+[18.575s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/service_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data
+[18.577s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/hook/pythonpath.sh'
+[18.578s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/service_demo/bin'
+[18.578s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(service_demo)
+[18.578s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/package.ps1'
+[18.579s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/package.dsv'
+[18.580s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/package.sh'
+[18.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/package.bash'
+[18.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo/package.zsh'
+[18.582s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/service_demo/share/colcon-core/packages/service_demo)
+[18.969s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo' for CMake module files
+[18.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/ros2_ws/src/topic_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data
+[18.970s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo' for CMake config files
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo/lib'
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo/bin'
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo/lib/pkgconfig/topic_demo.pc'
+[18.971s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages'
+[18.971s] Level 1:colcon.colcon_core.shell:create_environment_hook('topic_demo', 'pythonpath')
+[18.972s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/pythonpath.ps1'
+[18.972s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/pythonpath.dsv'
+[18.973s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/hook/pythonpath.sh'
+[18.973s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/ros2_ws/src/install/topic_demo/bin'
+[18.974s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(topic_demo)
+[18.974s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/package.ps1'
+[18.975s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/package.dsv'
+[18.975s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/package.sh'
+[18.976s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/package.bash'
+[18.976s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo/package.zsh'
+[18.976s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/ros2_ws/src/install/topic_demo/share/colcon-core/packages/topic_demo)
+[18.977s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[18.977s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[18.978s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[18.978s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[18.987s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.987s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.987s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[18.989s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[18.989s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[18.989s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/ros2_ws/src/install/local_setup.ps1'
+[18.990s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/ros2_ws/src/install/_local_setup_util_ps1.py'
+[18.992s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/ros2_ws/src/install/setup.ps1'
+[18.995s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/ros2_ws/src/install/local_setup.sh'
+[18.996s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/ros2_ws/src/install/_local_setup_util_sh.py'
+[18.997s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/ros2_ws/src/install/setup.sh'
+[19.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/ros2_ws/src/install/local_setup.bash'
+[19.001s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/ros2_ws/src/install/setup.bash'
+[19.004s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/ros2_ws/src/install/local_setup.zsh'
+[19.005s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/ros2_ws/src/install/setup.zsh'

@@ -1,0 +1,37 @@
+{
+  "package_name": "interfaces",
+  "output_dir": "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_generator_type_description/interfaces",
+  "idl_tuples": [
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ColorDetect.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ColorInfo.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ColorsInfo.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/LineROI.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ObjectInfo.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ObjectsInfo.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/PixelPosition.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/Point2D.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/Points.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/Pose2D.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:msg/ROI.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/GetPose.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetCircleROI.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetColorDetectParam.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetColorRGBA.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetFloat64List.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetFloat64.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetInt64.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetLineROI.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetPoint.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetPose2D.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetPose.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetStringList.idl",
+    "/home/ubuntu/ros2_ws/src/build/interfaces/rosidl_adapter/interfaces:srv/SetString.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "std_srvs:/opt/ros/jazzy/share/std_srvs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs"
+  ]
+}

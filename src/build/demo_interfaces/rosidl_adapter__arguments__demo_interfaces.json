@@ -1,0 +1,8 @@
+{
+  "package_name": "demo_interfaces",
+  "non_idl_tuples": [
+    "/home/ubuntu/ros2_ws/src/demo_interfaces:msg/String.msg",
+    "/home/ubuntu/ros2_ws/src/demo_interfaces:srv/AddInts.srv",
+    "/home/ubuntu/ros2_ws/src/demo_interfaces:action/FileDownload.action"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-744cbc24070c4825cd94.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "large_models_msgs__py",
+					"jsonFile" : "directory-large_models_msgs__py-8d0aaaa453cc26e59397.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/ros2_ws/src/build/large_models_msgs/large_models_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "large_models_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_large_models_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_large_models_msgs_egg-2f142fc7cd875439b3f0.json",
+					"name" : "ament_cmake_python_build_large_models_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_large_models_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_large_models_msgs-e23ffed5ca3bd5f0500d.json",
+					"name" : "ament_cmake_python_copy_large_models_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs-e00099423d065e11d81a.json",
+					"name" : "large_models_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__cpp-89515a017230e27fe888.json",
+					"name" : "large_models_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "large_models_msgs__py::@b0eef0902b5a819fbbcb",
+					"jsonFile" : "target-large_models_msgs__py-6387809500c709fe5c0a.json",
+					"name" : "large_models_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_generator_c-071f2953a7fbf1596145.json",
+					"name" : "large_models_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_generator_py-9adda787ffc0ecbdc932.json",
+					"name" : "large_models_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_generator_type_description-e82d1d494cc29e4c2357.json",
+					"name" : "large_models_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_c-6b9ee49cf3aea46ecfb1.json",
+					"name" : "large_models_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_cpp-fc7285097e489ac61c3b.json",
+					"name" : "large_models_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_fastrtps_c-9b3e9e72a966800682f2.json",
+					"name" : "large_models_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_fastrtps_cpp-610e644f85264ab96727.json",
+					"name" : "large_models_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_introspection_c-07baf7351bc11e7cd70c.json",
+					"name" : "large_models_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs__rosidl_typesupport_introspection_cpp-8f8aa42fccb651ee2a01.json",
+					"name" : "large_models_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs_s__rosidl_typesupport_c-cb23a8ba4babbb4afb03.json",
+					"name" : "large_models_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs_s__rosidl_typesupport_fastrtps_c-58b8f0d2595a7165e09a.json",
+					"name" : "large_models_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs_s__rosidl_typesupport_introspection_c-a58f06c3ba2413204089.json",
+					"name" : "large_models_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "large_models_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-large_models_msgs_uninstall-f4e0e96bd37eb4b8c895.json",
+					"name" : "large_models_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e744f8b64c37bf248e6a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/ros2_ws/src/build/large_models_msgs",
+		"source" : "/home/ubuntu/ros2_ws/src/large_models_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

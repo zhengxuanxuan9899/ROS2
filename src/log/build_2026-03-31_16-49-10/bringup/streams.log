@@ -1,0 +1,21 @@
+[3.126s] Invoking command in '/home/ubuntu/ros2_ws/src/bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/bringup build --build-base /home/ubuntu/ros2_ws/src/build/bringup/build install --record /home/ubuntu/ros2_ws/src/build/bringup/install.log --single-version-externally-managed install_data
+[3.730s] running egg_info
+[3.760s] writing ../build/bringup/bringup.egg-info/PKG-INFO
+[3.766s] writing dependency_links to ../build/bringup/bringup.egg-info/dependency_links.txt
+[3.783s] writing entry points to ../build/bringup/bringup.egg-info/entry_points.txt
+[3.800s] writing requirements to ../build/bringup/bringup.egg-info/requires.txt
+[3.800s] writing top-level names to ../build/bringup/bringup.egg-info/top_level.txt
+[3.862s] reading manifest file '../build/bringup/bringup.egg-info/SOURCES.txt'
+[3.863s] writing manifest file '../build/bringup/bringup.egg-info/SOURCES.txt'
+[3.865s] running build
+[3.865s] running build_py
+[3.866s] running install
+[3.876s] running install_lib
+[3.910s] running install_data
+[3.911s] running install_egg_info
+[3.943s] removing '/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages/bringup-0.0.0-py3.12.egg-info' (and everything under it)
+[3.947s] Copying ../build/bringup/bringup.egg-info to /home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages/bringup-0.0.0-py3.12.egg-info
+[3.947s] running install_scripts
+[4.195s] Installing startup_check script to /home/ubuntu/ros2_ws/src/install/bringup/lib/bringup
+[4.195s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/bringup/install.log'
+[4.451s] Invoked command in '/home/ubuntu/ros2_ws/src/bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/bringup build --build-base /home/ubuntu/ros2_ws/src/build/bringup/build install --record /home/ubuntu/ros2_ws/src/build/bringup/install.log --single-version-externally-managed install_data

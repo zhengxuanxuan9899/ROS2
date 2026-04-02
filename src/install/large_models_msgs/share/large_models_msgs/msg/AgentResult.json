@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "large_models_msgs/msg/AgentResult",
+      "fields": [
+        {
+          "name": "action",
+          "type": {
+            "type_id": 161,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "response",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "large_models_msgs/msg/AgentResult",
+      "hash_string": "RIHS01_674d83c047e0b92f16217cbda12a5cbd7a04447216e43cdc760d3065678abb4a"
+    }
+  ]
+}

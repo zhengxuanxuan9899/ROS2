@@ -1,0 +1,2 @@
+[console_scripts]
+param_demo = param_demo.param_demo:main

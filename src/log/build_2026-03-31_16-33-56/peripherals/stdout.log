@@ -1,0 +1,62 @@
+running egg_info
+creating ../build/peripherals/peripherals.egg-info
+writing ../build/peripherals/peripherals.egg-info/PKG-INFO
+writing dependency_links to ../build/peripherals/peripherals.egg-info/dependency_links.txt
+writing entry points to ../build/peripherals/peripherals.egg-info/entry_points.txt
+writing requirements to ../build/peripherals/peripherals.egg-info/requires.txt
+writing top-level names to ../build/peripherals/peripherals.egg-info/top_level.txt
+writing manifest file '../build/peripherals/peripherals.egg-info/SOURCES.txt'
+reading manifest file '../build/peripherals/peripherals.egg-info/SOURCES.txt'
+writing manifest file '../build/peripherals/peripherals.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/src/build/peripherals/build
+creating /home/ubuntu/ros2_ws/src/build/peripherals/build/lib
+creating /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+copying peripherals/__init__.py -> /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+copying peripherals/joystick_control_old.py -> /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+copying peripherals/joystick_control.py -> /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+copying peripherals/sonar_controller_node.py -> /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+copying peripherals/teleop_key_control.py -> /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+copying /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals/__init__.py -> /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+copying /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals/joystick_control_old.py -> /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+copying /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals/joystick_control.py -> /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+copying /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals/sonar_controller_node.py -> /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+copying /home/ubuntu/ros2_ws/src/build/peripherals/build/lib/peripherals/teleop_key_control.py -> /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals
+byte-compiling /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals/joystick_control_old.py to joystick_control_old.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals/joystick_control.py to joystick_control.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals/sonar_controller_node.py to sonar_controller_node.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals/teleop_key_control.py to teleop_key_control.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/ament_index
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/ament_index/resource_index/packages
+copying resource/peripherals -> /home/ubuntu/ros2_ws/src/install/peripherals/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+copying launch/usb_cam.launch.py -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+copying launch/joystick_control_old.launch.py -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+copying launch/sonar_controller_node.launch.py -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+copying launch/imu_filter.launch.py -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+copying launch/joystick_control.launch.py -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/launch/include
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/lidar_filters_config_a1.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/lidar_filters_config_ld19.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/usb_cam_param.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/lidar_filters_config_ld14p.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/lidar_filters_config_g4.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+copying config/camera_info.yaml -> /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/config
+creating /home/ubuntu/ros2_ws/src/install/peripherals/share/peripherals/rviz
+running install_egg_info
+Copying ../build/peripherals/peripherals.egg-info to /home/ubuntu/ros2_ws/src/install/peripherals/lib/python3.12/site-packages/peripherals-0.0.0-py3.12.egg-info
+running install_scripts
+Installing joystick_control script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+Installing sonar_controller script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+Installing teleop_key_control script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+Installing tf_broadcaster_imu script to /home/ubuntu/ros2_ws/src/install/peripherals/lib/peripherals
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/peripherals/install.log'

@@ -1,0 +1,22 @@
+[2.245s] Invoking command in '/home/ubuntu/ros2_ws/src/service_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data
+[2.727s] running egg_info
+[2.757s] writing ../build/service_demo/service_demo.egg-info/PKG-INFO
+[2.758s] writing dependency_links to ../build/service_demo/service_demo.egg-info/dependency_links.txt
+[2.758s] writing entry points to ../build/service_demo/service_demo.egg-info/entry_points.txt
+[2.758s] writing requirements to ../build/service_demo/service_demo.egg-info/requires.txt
+[2.758s] writing top-level names to ../build/service_demo/service_demo.egg-info/top_level.txt
+[2.815s] reading manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+[2.816s] writing manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+[2.817s] running build
+[2.817s] running build_py
+[2.817s] running install
+[2.827s] running install_lib
+[2.858s] running install_data
+[2.858s] running install_egg_info
+[2.889s] removing '/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo-0.0.0-py3.12.egg-info' (and everything under it)
+[2.892s] Copying ../build/service_demo/service_demo.egg-info to /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo-0.0.0-py3.12.egg-info
+[2.892s] running install_scripts
+[3.106s] Installing service_client script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+[3.106s] Installing service_server script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+[3.113s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/service_demo/install.log'
+[3.259s] Invoked command in '/home/ubuntu/ros2_ws/src/service_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/service_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/service_demo build --build-base /home/ubuntu/ros2_ws/src/build/service_demo/build install --record /home/ubuntu/ros2_ws/src/build/service_demo/install.log --single-version-externally-managed install_data

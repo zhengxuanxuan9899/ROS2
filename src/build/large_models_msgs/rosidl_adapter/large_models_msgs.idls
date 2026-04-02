@@ -1,0 +1,8 @@
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:msg/AgentResult.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:msg/Transport.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetString.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetModel.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetContent.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetInt32.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetBox.idl
+/home/ubuntu/ros2_ws/src/build/large_models_msgs/rosidl_adapter/large_models_msgs:srv/SetTransportObject.idl

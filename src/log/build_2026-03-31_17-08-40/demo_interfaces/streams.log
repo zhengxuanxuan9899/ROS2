@@ -1,0 +1,225 @@
+[0.037s] Invoking command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/demo_interfaces -- -j4 -l4
+[0.732s] [  1%] Built target demo_interfaces__rosidl_generator_type_description
+[0.732s] [  1%] Built target ament_cmake_python_copy_demo_interfaces
+[0.732s] [ 22%] Built target demo_interfaces__rosidl_generator_c
+[0.732s] [ 24%] Built target demo_interfaces__cpp
+[0.732s] [ 37%] Built target demo_interfaces__rosidl_typesupport_fastrtps_c
+[0.732s] [ 42%] Built target demo_interfaces__rosidl_typesupport_introspection_c
+[0.732s] [ 51%] Built target demo_interfaces__rosidl_typesupport_c
+[0.732s] [ 68%] Built target demo_interfaces__rosidl_typesupport_cpp
+[0.735s] [ 70%] Built target demo_interfaces__rosidl_typesupport_introspection_cpp
+[0.735s] [ 79%] Built target demo_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.736s] [ 79%] Built target demo_interfaces
+[0.736s] [ 81%] Built target demo_interfaces__py
+[0.736s] [ 88%] Built target demo_interfaces__rosidl_generator_py
+[0.751s] [ 92%] Built target demo_interfaces_s__rosidl_typesupport_introspection_c
+[0.752s] [ 96%] Built target demo_interfaces_s__rosidl_typesupport_c
+[0.760s] [100%] Built target demo_interfaces_s__rosidl_typesupport_fastrtps_c
+[0.809s] running egg_info
+[0.849s] writing demo_interfaces.egg-info/PKG-INFO
+[0.851s] writing dependency_links to demo_interfaces.egg-info/dependency_links.txt
+[0.852s] writing top-level names to demo_interfaces.egg-info/top_level.txt
+[0.964s] reading manifest file 'demo_interfaces.egg-info/SOURCES.txt'
+[0.966s] writing manifest file 'demo_interfaces.egg-info/SOURCES.txt'
+[1.076s] [100%] Built target ament_cmake_python_build_demo_interfaces_egg
+[1.229s] Invoked command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/demo_interfaces -- -j4 -l4
+[1.250s] Invoking command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/demo_interfaces
+[1.277s] -- Install configuration: ""
+[1.278s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/ament_index/resource_index/rosidl_interfaces/demo_interfaces
+[1.279s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/msg/String.json
+[1.279s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/srv/AddInts.json
+[1.280s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/action/FileDownload.json
+[1.280s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.281s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.281s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/string.h
+[1.282s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.282s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.282s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__functions.c
+[1.284s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__struct.h
+[1.286s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__type_support.c
+[1.286s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__description.c
+[1.287s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__functions.h
+[1.287s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__type_support.h
+[1.288s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.291s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.292s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__functions.h
+[1.292s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__type_support.h
+[1.292s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__struct.h
+[1.292s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__type_support.c
+[1.292s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__functions.c
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__description.c
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/add_ints.h
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__functions.c
+[1.293s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__description.c
+[1.293s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__type_support.c
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__type_support.h
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__struct.h
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__functions.h
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/file_download.h
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/library_path.sh
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/library_path.dsv
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_generator_c.so
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.294s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__rosidl_typesupport_fastrtps_c.h
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__rosidl_typesupport_fastrtps_c.h
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.295s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__rosidl_typesupport_fastrtps_c.h
+[1.296s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.299s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.300s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.300s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.300s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/string.hpp
+[1.300s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.300s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__traits.hpp
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__struct.hpp
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__builder.hpp
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__type_support.hpp
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/add_ints.hpp
+[1.304s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.305s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__builder.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__struct.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__traits.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__type_support.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__struct.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__traits.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__builder.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__type_support.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/file_download.hpp
+[1.306s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.308s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.309s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.309s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__rosidl_typesupport_fastrtps_cpp.hpp
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/dds_fastrtps
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/dds_fastrtps
+[1.310s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[1.311s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__rosidl_typesupport_fastrtps_cpp.hpp
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/dds_fastrtps
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.312s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__type_support.c
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__rosidl_typesupport_introspection_c.h
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__type_support.c
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__rosidl_typesupport_introspection_c.h
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.313s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.314s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__type_support.c
+[1.314s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__rosidl_typesupport_introspection_c.h
+[1.314s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_introspection_c.so
+[1.314s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_c.so
+[1.314s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces
+[1.314s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__rosidl_typesupport_introspection_cpp.hpp
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/msg/detail/string__type_support.cpp
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail
+[1.318s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__rosidl_typesupport_introspection_cpp.hpp
+[1.322s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/srv/detail/add_ints__type_support.cpp
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__type_support.cpp
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/include/demo_interfaces/demo_interfaces/action/detail/file_download__rosidl_typesupport_introspection_cpp.hpp
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_typesupport_cpp.so
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/pythonpath.sh
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/pythonpath.dsv
+[1.323s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces-0.0.0-py3.12.egg-info
+[1.323s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[1.324s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[1.324s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.324s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.324s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces
+[1.324s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/_demo_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.324s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/_demo_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.327s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/msg
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/msg/__init__.py
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/msg/_string_s.c
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/msg/_string.py
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/__init__.py
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/srv
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/srv/_add_ints_s.c
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/srv/_add_ints.py
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/srv/__init__.py
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.328s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/_demo_interfaces_s.ep.rosidl_typesupport_c.c
+[1.329s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_c.so
+[1.329s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/action
+[1.329s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/action/__init__.py
+[1.329s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/action/_file_download.py
+[1.329s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/action/_file_download_s.c
+[1.396s] Listing '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces'...
+[1.397s] Listing '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/action'...
+[1.397s] Listing '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/msg'...
+[1.397s] Listing '/home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/srv'...
+[1.442s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.443s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.444s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/python3.12/site-packages/demo_interfaces/demo_interfaces_s__rosidl_typesupport_c.so
+[1.447s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/lib/libdemo_interfaces__rosidl_generator_py.so
+[1.447s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/msg/String.idl
+[1.447s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/srv/AddInts.idl
+[1.448s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/action/FileDownload.idl
+[1.450s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/msg/String.msg
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/srv/AddInts.srv
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/action/FileDownload.action
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/ament_index/resource_index/package_run_dependencies/demo_interfaces
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/ament_index/resource_index/parent_prefix_path/demo_interfaces
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/ament_prefix_path.sh
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/ament_prefix_path.dsv
+[1.451s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/path.sh
+[1.452s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/environment/path.dsv
+[1.452s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/local_setup.bash
+[1.452s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/local_setup.sh
+[1.452s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/local_setup.zsh
+[1.452s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/local_setup.dsv
+[1.453s] -- Installing: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.dsv
+[1.453s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/ament_index/resource_index/packages/demo_interfaces
+[1.453s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_generator_cExport.cmake
+[1.455s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.456s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.456s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.456s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_generator_cppExport.cmake
+[1.457s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.457s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.457s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.457s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.457s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_cExport.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_cppExport.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.458s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_generator_pyExport.cmake
+[1.459s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/export_demo_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.459s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.459s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.460s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.460s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.460s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.460s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.460s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.461s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfacesConfig.cmake
+[1.461s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/cmake/demo_interfacesConfig-version.cmake
+[1.461s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/demo_interfaces/share/demo_interfaces/package.xml
+[1.467s] Invoked command in '/home/ubuntu/ros2_ws/src/build/demo_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/src/install/sdk:/home/ubuntu/ros2_ws/src/install/ros_robot_controller:/home/ubuntu/ros2_ws/src/install/peripherals:/home/ubuntu/ros2_ws/src/install/launch_demo:/home/ubuntu/ros2_ws/src/install/large_models:/home/ubuntu/ros2_ws/src/install/example:/home/ubuntu/ros2_ws/src/install/controller:/home/ubuntu/ros2_ws/src/install/bringup:/home/ubuntu/ros2_ws/src/install/app:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/demo_interfaces

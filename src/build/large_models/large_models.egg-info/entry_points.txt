@@ -1,0 +1,10 @@
+[console_scripts]
+agent_process = large_models.agent_process:main
+llm_color_track = large_models.llm_color_track:main
+llm_control_move = large_models.llm_control_move:main
+llm_visual_patrol = large_models.llm_visual_patrol:main
+tts_node = large_models.tts_node:main
+vllm_obstacle_avoidance = large_models.vllm_obstacle_avoidance:main
+vllm_smart_housekeeper = large_models.vllm_smart_housekeeper:main
+vllm_with_camera = large_models.vllm_with_camera:main
+vocal_detect = large_models.vocal_detect:main

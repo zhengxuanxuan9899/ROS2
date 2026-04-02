@@ -1,0 +1,39 @@
+running egg_info
+creating ../build/service_demo/service_demo.egg-info
+writing ../build/service_demo/service_demo.egg-info/PKG-INFO
+writing dependency_links to ../build/service_demo/service_demo.egg-info/dependency_links.txt
+writing entry points to ../build/service_demo/service_demo.egg-info/entry_points.txt
+writing requirements to ../build/service_demo/service_demo.egg-info/requires.txt
+writing top-level names to ../build/service_demo/service_demo.egg-info/top_level.txt
+writing manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+reading manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+writing manifest file '../build/service_demo/service_demo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/src/build/service_demo/build
+creating /home/ubuntu/ros2_ws/src/build/service_demo/build/lib
+creating /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo
+copying service_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo
+copying service_demo/service_server.py -> /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo
+copying service_demo/service_client.py -> /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo
+copying /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo
+copying /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo/service_server.py -> /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo
+copying /home/ubuntu/ros2_ws/src/build/service_demo/build/lib/service_demo/service_client.py -> /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo
+byte-compiling /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo/service_server.py to service_server.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo/service_client.py to service_client.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/src/install/service_demo/share/ament_index
+creating /home/ubuntu/ros2_ws/src/install/service_demo/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/src/install/service_demo/share/ament_index/resource_index/packages
+copying resource/service_demo -> /home/ubuntu/ros2_ws/src/install/service_demo/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/src/install/service_demo/share/service_demo
+running install_egg_info
+Copying ../build/service_demo/service_demo.egg-info to /home/ubuntu/ros2_ws/src/install/service_demo/lib/python3.12/site-packages/service_demo-0.0.0-py3.12.egg-info
+running install_scripts
+Installing service_client script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+Installing service_server script to /home/ubuntu/ros2_ws/src/install/service_demo/lib/service_demo
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/service_demo/install.log'

@@ -1,0 +1,16 @@
+msg/AgentResult.idl
+msg/AgentResult.msg
+msg/Transport.idl
+msg/Transport.msg
+srv/SetBox.idl
+srv/SetBox.srv
+srv/SetContent.idl
+srv/SetContent.srv
+srv/SetInt32.idl
+srv/SetInt32.srv
+srv/SetModel.idl
+srv/SetModel.srv
+srv/SetString.idl
+srv/SetString.srv
+srv/SetTransportObject.idl
+srv/SetTransportObject.srv

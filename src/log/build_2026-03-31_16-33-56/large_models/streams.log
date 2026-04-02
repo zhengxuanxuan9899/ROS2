@@ -1,0 +1,83 @@
+[2.234s] Invoking command in '/home/ubuntu/ros2_ws/src/large_models': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data
+[2.919s] running egg_info
+[2.923s] creating ../build/large_models/large_models.egg-info
+[2.966s] writing ../build/large_models/large_models.egg-info/PKG-INFO
+[2.971s] writing dependency_links to ../build/large_models/large_models.egg-info/dependency_links.txt
+[2.971s] writing entry points to ../build/large_models/large_models.egg-info/entry_points.txt
+[2.975s] writing requirements to ../build/large_models/large_models.egg-info/requires.txt
+[2.977s] writing top-level names to ../build/large_models/large_models.egg-info/top_level.txt
+[2.977s] writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+[3.049s] reading manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+[3.052s] writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+[3.052s] running build
+[3.053s] running build_py
+[3.053s] creating /home/ubuntu/ros2_ws/src/build/large_models/build
+[3.055s] creating /home/ubuntu/ros2_ws/src/build/large_models/build/lib
+[3.055s] creating /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.055s] copying large_models/llm_color_track.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.058s] copying large_models/vocal_detect.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.058s] copying large_models/config.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/__init__.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/vllm_smart_housekeeper.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/vllm_obstacle_avoidance.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/agent_process.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/llm_visual_patrol.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/llm_control_move.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.061s] copying large_models/tts_node.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.062s] copying large_models/vllm_with_camera.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+[3.062s] running install
+[3.078s] running install_lib
+[3.121s] creating /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_color_track.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vocal_detect.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/config.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/__init__.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_smart_housekeeper.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_obstacle_avoidance.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.124s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/agent_process.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.126s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_visual_patrol.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.128s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_control_move.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.128s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/tts_node.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.128s] copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_with_camera.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+[3.133s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_color_track.py to llm_color_track.cpython-312.pyc
+[3.133s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vocal_detect.py to vocal_detect.cpython-312.pyc
+[3.136s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/config.py to config.cpython-312.pyc
+[3.140s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/__init__.py to __init__.cpython-312.pyc
+[3.140s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_smart_housekeeper.py to vllm_smart_housekeeper.cpython-312.pyc
+[3.141s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_obstacle_avoidance.py to vllm_obstacle_avoidance.cpython-312.pyc
+[3.145s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/agent_process.py to agent_process.cpython-312.pyc
+[3.149s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_visual_patrol.py to llm_visual_patrol.cpython-312.pyc
+[3.151s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_control_move.py to llm_control_move.cpython-312.pyc
+[3.155s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/tts_node.py to tts_node.cpython-312.pyc
+[3.157s] byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_with_camera.py to vllm_with_camera.cpython-312.pyc
+[3.160s] running install_data
+[3.164s] creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index
+[3.164s] creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index
+[3.164s] creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index/packages
+[3.164s] copying resource/large_models -> /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index/packages
+[3.164s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models
+[3.164s] creating /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.164s] copying launch/llm_control_move.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.164s] copying launch/tts_node.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/llm_color_track.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/llm_visual_patrol.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/agent_process.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/vllm_obstacle_avoidance.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/vllm_with_camera.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/start.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/vllm_smart_housekeeper.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.168s] copying launch/vocal_detect.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+[3.169s] running install_egg_info
+[3.209s] Copying ../build/large_models/large_models.egg-info to /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info
+[3.210s] running install_scripts
+[3.563s] Installing agent_process script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.565s] Installing llm_color_track script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.566s] Installing llm_control_move script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.568s] Installing llm_visual_patrol script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.570s] Installing tts_node script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.570s] Installing vllm_obstacle_avoidance script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.575s] Installing vllm_smart_housekeeper script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.575s] Installing vllm_with_camera script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.575s] Installing vocal_detect script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.577s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/large_models/install.log'
+[3.804s] Invoked command in '/home/ubuntu/ros2_ws/src/large_models' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data

@@ -1,0 +1,83 @@
+[3.244s] Invoking command in '/home/ubuntu/ros2_ws/src/app': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data
+[3.842s] running egg_info
+[3.843s] creating ../build/app/app.egg-info
+[3.871s] writing ../build/app/app.egg-info/PKG-INFO
+[3.873s] writing dependency_links to ../build/app/app.egg-info/dependency_links.txt
+[3.873s] writing entry points to ../build/app/app.egg-info/entry_points.txt
+[3.874s] writing requirements to ../build/app/app.egg-info/requires.txt
+[3.874s] writing top-level names to ../build/app/app.egg-info/top_level.txt
+[3.875s] writing manifest file '../build/app/app.egg-info/SOURCES.txt'
+[3.944s] reading manifest file '../build/app/app.egg-info/SOURCES.txt'
+[3.946s] writing manifest file '../build/app/app.egg-info/SOURCES.txt'
+[3.947s] running build
+[3.947s] running build_py
+[3.947s] creating /home/ubuntu/ros2_ws/src/build/app/build
+[3.948s] creating /home/ubuntu/ros2_ws/src/build/app/build/lib
+[3.948s] creating /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.948s] copying app/tracking.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.949s] copying app/gesture_control_node.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.950s] copying app/__init__.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.951s] copying app/line_following.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.951s] copying app/qrcode.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.951s] copying app/hand_trajectory_node.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.952s] copying app/avoidance_node.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.953s] copying app/common.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.953s] copying app/hand_gesture.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.954s] copying app/obj_loader.py -> /home/ubuntu/ros2_ws/src/build/app/build/lib/app
+[3.954s] running install
+[3.968s] running install_lib
+[4.000s] creating /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.003s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/tracking.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.003s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/gesture_control_node.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/__init__.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/line_following.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/qrcode.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/hand_trajectory_node.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/avoidance_node.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/common.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/hand_gesture.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.004s] copying /home/ubuntu/ros2_ws/src/build/app/build/lib/app/obj_loader.py -> /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app
+[4.006s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/tracking.py to tracking.cpython-312.pyc
+[4.021s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/gesture_control_node.py to gesture_control_node.cpython-312.pyc
+[4.028s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/__init__.py to __init__.cpython-312.pyc
+[4.030s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/line_following.py to line_following.cpython-312.pyc
+[4.039s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/qrcode.py to qrcode.cpython-312.pyc
+[4.045s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/hand_trajectory_node.py to hand_trajectory_node.cpython-312.pyc
+[4.051s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/avoidance_node.py to avoidance_node.cpython-312.pyc
+[4.056s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/common.py to common.cpython-312.pyc
+[4.057s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/hand_gesture.py to hand_gesture.cpython-312.pyc
+[4.061s] byte-compiling /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app/obj_loader.py to obj_loader.cpython-312.pyc
+[4.063s] running install_data
+[4.063s] creating /home/ubuntu/ros2_ws/src/install/app/share/ament_index
+[4.064s] creating /home/ubuntu/ros2_ws/src/install/app/share/ament_index/resource_index
+[4.064s] creating /home/ubuntu/ros2_ws/src/install/app/share/ament_index/resource_index/packages
+[4.066s] copying resource/app -> /home/ubuntu/ros2_ws/src/install/app/share/ament_index/resource_index/packages
+[4.066s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/app/share/app
+[4.066s] creating /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.066s] copying launch/line_following.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.067s] copying launch/line_following_node.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.067s] copying launch/qrcode.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.067s] copying launch/start_app.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.069s] copying launch/avoidance_node.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.069s] copying launch/object_tracking.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.069s] copying launch/object_tracking_node.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.070s] copying launch/gesture_control_node.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[4.070s] creating /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/model.jpg -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/cow.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/pirate-ship-fat.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/rat.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/fox.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.070s] copying models/chair.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.071s] copying models/bicycle.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.072s] copying models/wolf.obj -> /home/ubuntu/ros2_ws/src/install/app/share/app/models
+[4.076s] running install_egg_info
+[4.108s] Copying ../build/app/app.egg-info to /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app-0.0.0-py3.12.egg-info
+[4.110s] running install_scripts
+[4.486s] Installing avoidance_node script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.486s] Installing gesture_control_node script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.486s] Installing line_following script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.486s] Installing qrcode script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.486s] Installing tracking script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.490s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/app/install.log'
+[4.960s] Invoked command in '/home/ubuntu/ros2_ws/src/app' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data

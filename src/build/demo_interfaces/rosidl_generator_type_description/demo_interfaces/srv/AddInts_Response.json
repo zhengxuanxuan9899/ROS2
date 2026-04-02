@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "demo_interfaces/srv/AddInts_Response",
+      "fields": [
+        {
+          "name": "sum",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "demo_interfaces/srv/AddInts_Response",
+      "hash_string": "RIHS01_e2ad4205ba92b30b31f292b80842e0985685111b34d89b9fc85739b1f6086770"
+    }
+  ]
+}

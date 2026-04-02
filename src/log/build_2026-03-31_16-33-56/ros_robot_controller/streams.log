@@ -1,0 +1,42 @@
+[2.668s] Invoking command in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_robot_controller build --build-base /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build install --record /home/ubuntu/ros2_ws/src/build/ros_robot_controller/install.log --single-version-externally-managed install_data
+[3.350s] running egg_info
+[3.350s] creating ../../build/ros_robot_controller/ros_robot_controller.egg-info
+[3.390s] writing ../../build/ros_robot_controller/ros_robot_controller.egg-info/PKG-INFO
+[3.392s] writing dependency_links to ../../build/ros_robot_controller/ros_robot_controller.egg-info/dependency_links.txt
+[3.393s] writing entry points to ../../build/ros_robot_controller/ros_robot_controller.egg-info/entry_points.txt
+[3.394s] writing requirements to ../../build/ros_robot_controller/ros_robot_controller.egg-info/requires.txt
+[3.396s] writing top-level names to ../../build/ros_robot_controller/ros_robot_controller.egg-info/top_level.txt
+[3.396s] writing manifest file '../../build/ros_robot_controller/ros_robot_controller.egg-info/SOURCES.txt'
+[3.498s] reading manifest file '../../build/ros_robot_controller/ros_robot_controller.egg-info/SOURCES.txt'
+[3.502s] writing manifest file '../../build/ros_robot_controller/ros_robot_controller.egg-info/SOURCES.txt'
+[3.506s] running build
+[3.507s] running build_py
+[3.511s] creating /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build
+[3.513s] creating /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib
+[3.515s] creating /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller
+[3.518s] copying ros_robot_controller/__init__.py -> /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller
+[3.521s] copying ros_robot_controller/ros_robot_controller_sdk.py -> /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller
+[3.522s] copying ros_robot_controller/ros_robot_controller_node.py -> /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller
+[3.528s] running install
+[3.550s] running install_lib
+[3.645s] creating /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller
+[3.648s] copying /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller/__init__.py -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller
+[3.654s] copying /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller/ros_robot_controller_sdk.py -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller
+[3.655s] copying /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build/lib/ros_robot_controller/ros_robot_controller_node.py -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller
+[3.659s] byte-compiling /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller/__init__.py to __init__.cpython-312.pyc
+[3.660s] byte-compiling /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller/ros_robot_controller_sdk.py to ros_robot_controller_sdk.cpython-312.pyc
+[3.675s] byte-compiling /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller/ros_robot_controller_node.py to ros_robot_controller_node.cpython-312.pyc
+[3.693s] running install_data
+[3.694s] creating /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ament_index
+[3.695s] creating /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ament_index/resource_index
+[3.695s] creating /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ament_index/resource_index/packages
+[3.696s] copying resource/ros_robot_controller -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ament_index/resource_index/packages
+[3.696s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller
+[3.696s] creating /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/launch
+[3.696s] copying launch/ros_robot_controller.launch.py -> /home/ubuntu/ros2_ws/src/install/ros_robot_controller/share/ros_robot_controller/launch
+[3.696s] running install_egg_info
+[3.767s] Copying ../../build/ros_robot_controller/ros_robot_controller.egg-info to /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages/ros_robot_controller-0.0.0-py3.12.egg-info
+[3.768s] running install_scripts
+[4.121s] Installing ros_robot_controller script to /home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/ros_robot_controller
+[4.127s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/ros_robot_controller/install.log'
+[4.320s] Invoked command in '/home/ubuntu/ros2_ws/src/driver/ros_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/ros_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_robot_controller build --build-base /home/ubuntu/ros2_ws/src/build/ros_robot_controller/build install --record /home/ubuntu/ros2_ws/src/build/ros_robot_controller/install.log --single-version-externally-managed install_data

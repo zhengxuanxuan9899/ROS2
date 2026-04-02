@@ -1,0 +1,19 @@
+[3.528s] Invoking command in '/home/ubuntu/ros2_ws/src/example': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data
+[4.175s] running egg_info
+[4.246s] writing ../build/example/example.egg-info/PKG-INFO
+[4.249s] writing dependency_links to ../build/example/example.egg-info/dependency_links.txt
+[4.255s] writing requirements to ../build/example/example.egg-info/requires.txt
+[4.255s] writing top-level names to ../build/example/example.egg-info/top_level.txt
+[4.349s] reading manifest file '../build/example/example.egg-info/SOURCES.txt'
+[4.349s] writing manifest file '../build/example/example.egg-info/SOURCES.txt'
+[4.349s] running build
+[4.349s] running build_py
+[4.357s] running install
+[4.368s] running install_lib
+[4.415s] running install_data
+[4.416s] running install_egg_info
+[4.483s] removing '/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example-0.0.0-py3.12.egg-info' (and everything under it)
+[4.483s] Copying ../build/example/example.egg-info to /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example-0.0.0-py3.12.egg-info
+[4.487s] running install_scripts
+[5.040s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/example/install.log'
+[5.585s] Invoked command in '/home/ubuntu/ros2_ws/src/example' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data

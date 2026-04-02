@@ -1,0 +1,22 @@
+[3.201s] Invoking command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data
+[3.777s] running egg_info
+[3.805s] writing ../build/DDS_qos_demo/DDS_qos_demo.egg-info/PKG-INFO
+[3.806s] writing dependency_links to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/dependency_links.txt
+[3.807s] writing entry points to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/entry_points.txt
+[3.808s] writing requirements to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/requires.txt
+[3.809s] writing top-level names to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/top_level.txt
+[3.874s] reading manifest file '../build/DDS_qos_demo/DDS_qos_demo.egg-info/SOURCES.txt'
+[3.877s] writing manifest file '../build/DDS_qos_demo/DDS_qos_demo.egg-info/SOURCES.txt'
+[3.877s] running build
+[3.877s] running build_py
+[3.881s] running install
+[3.891s] running install_lib
+[3.923s] running install_data
+[3.923s] running install_egg_info
+[3.961s] removing '/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo-0.0.0-py3.12.egg-info' (and everything under it)
+[3.964s] Copying ../build/DDS_qos_demo/DDS_qos_demo.egg-info to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo-0.0.0-py3.12.egg-info
+[3.965s] running install_scripts
+[4.270s] Installing DDS_qos_pub script to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/DDS_qos_demo
+[4.272s] Installing DDS_qos_sub script to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/DDS_qos_demo
+[4.277s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log'
+[4.956s] Invoked command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data

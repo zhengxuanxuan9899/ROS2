@@ -1,0 +1,82 @@
+[2.680s] Invoking command in '/home/ubuntu/ros2_ws/src/driver/sdk': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdk build --build-base /home/ubuntu/ros2_ws/src/build/sdk/build install --record /home/ubuntu/ros2_ws/src/build/sdk/install.log --single-version-externally-managed install_data
+[3.308s] running egg_info
+[3.308s] creating ../../build/sdk/sdk.egg-info
+[3.339s] writing ../../build/sdk/sdk.egg-info/PKG-INFO
+[3.340s] writing dependency_links to ../../build/sdk/sdk.egg-info/dependency_links.txt
+[3.340s] writing requirements to ../../build/sdk/sdk.egg-info/requires.txt
+[3.340s] writing top-level names to ../../build/sdk/sdk.egg-info/top_level.txt
+[3.340s] writing manifest file '../../build/sdk/sdk.egg-info/SOURCES.txt'
+[3.484s] reading manifest file '../../build/sdk/sdk.egg-info/SOURCES.txt'
+[3.485s] writing manifest file '../../build/sdk/sdk.egg-info/SOURCES.txt'
+[3.485s] running build
+[3.485s] running build_py
+[3.486s] creating /home/ubuntu/ros2_ws/src/build/sdk/build
+[3.487s] creating /home/ubuntu/ros2_ws/src/build/sdk/build/lib
+[3.489s] creating /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.489s] copying sdk/MotorControlDemo.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.490s] copying sdk/hardware_test.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.490s] copying sdk/__init__.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.490s] copying sdk/ros_robot_controller_sdk.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.490s] copying sdk/key.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.490s] copying sdk/led.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.493s] copying sdk/FourInfrared.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.493s] copying sdk/BuzzerControlDemo.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.493s] copying sdk/sonar.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/Misc.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/common.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/yaml_handle.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/PWMServoControlDemo.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/mecanum.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/RGBControlDemo.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/fps.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.494s] copying sdk/pid.py -> /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk
+[3.495s] running install
+[3.521s] running install_lib
+[3.597s] creating /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/MotorControlDemo.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/hardware_test.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/__init__.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/ros_robot_controller_sdk.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/key.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.598s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/led.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.602s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/FourInfrared.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.602s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/BuzzerControlDemo.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.603s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/sonar.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.603s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/Misc.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.603s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/common.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.603s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/yaml_handle.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.604s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/PWMServoControlDemo.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.604s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/mecanum.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.604s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/RGBControlDemo.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.604s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/fps.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.604s] copying /home/ubuntu/ros2_ws/src/build/sdk/build/lib/sdk/pid.py -> /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk
+[3.609s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/MotorControlDemo.py to MotorControlDemo.cpython-312.pyc
+[3.610s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/hardware_test.py to hardware_test.cpython-312.pyc
+[3.614s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/__init__.py to __init__.cpython-312.pyc
+[3.615s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/ros_robot_controller_sdk.py to ros_robot_controller_sdk.cpython-312.pyc
+[3.639s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/key.py to key.cpython-312.pyc
+[3.639s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/led.py to led.cpython-312.pyc
+[3.639s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/FourInfrared.py to FourInfrared.cpython-312.pyc
+[3.640s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/BuzzerControlDemo.py to BuzzerControlDemo.cpython-312.pyc
+[3.641s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/sonar.py to sonar.cpython-312.pyc
+[3.652s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/Misc.py to Misc.cpython-312.pyc
+[3.652s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/common.py to common.cpython-312.pyc
+[3.657s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/yaml_handle.py to yaml_handle.cpython-312.pyc
+[3.658s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/PWMServoControlDemo.py to PWMServoControlDemo.cpython-312.pyc
+[3.663s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/mecanum.py to mecanum.cpython-312.pyc
+[3.669s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/RGBControlDemo.py to RGBControlDemo.cpython-312.pyc
+[3.670s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/fps.py to fps.cpython-312.pyc
+[3.671s] byte-compiling /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/pid.py to pid.cpython-312.pyc
+[3.675s] /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk/pid.py:38: SyntaxWarning: invalid escape sequence '\i'
+[3.675s]   """Calculates PID value for given reference feedback
+[3.676s] running install_data
+[3.677s] creating /home/ubuntu/ros2_ws/src/install/sdk/share/ament_index
+[3.677s] creating /home/ubuntu/ros2_ws/src/install/sdk/share/ament_index/resource_index
+[3.677s] creating /home/ubuntu/ros2_ws/src/install/sdk/share/ament_index/resource_index/packages
+[3.680s] copying resource/sdk -> /home/ubuntu/ros2_ws/src/install/sdk/share/ament_index/resource_index/packages
+[3.680s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/sdk/share/sdk
+[3.681s] running install_egg_info
+[3.753s] Copying ../../build/sdk/sdk.egg-info to /home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages/sdk-0.0.0-py3.12.egg-info
+[3.756s] running install_scripts
+[4.053s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/sdk/install.log'
+[4.256s] Invoked command in '/home/ubuntu/ros2_ws/src/driver/sdk' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/sdk/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sdk build --build-base /home/ubuntu/ros2_ws/src/build/sdk/build install --record /home/ubuntu/ros2_ws/src/build/sdk/install.log --single-version-externally-managed install_data

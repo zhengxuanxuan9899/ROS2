@@ -1,0 +1,26 @@
+[3.166s] Invoking command in '/home/ubuntu/ros2_ws/src/app': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data
+[3.732s] running egg_info
+[3.765s] writing ../build/app/app.egg-info/PKG-INFO
+[3.766s] writing dependency_links to ../build/app/app.egg-info/dependency_links.txt
+[3.768s] writing entry points to ../build/app/app.egg-info/entry_points.txt
+[3.768s] writing requirements to ../build/app/app.egg-info/requires.txt
+[3.770s] writing top-level names to ../build/app/app.egg-info/top_level.txt
+[3.836s] reading manifest file '../build/app/app.egg-info/SOURCES.txt'
+[3.837s] writing manifest file '../build/app/app.egg-info/SOURCES.txt'
+[3.838s] running build
+[3.838s] running build_py
+[3.839s] running install
+[3.851s] running install_lib
+[3.886s] running install_data
+[3.886s] copying launch/line_following.launch.py -> /home/ubuntu/ros2_ws/src/install/app/share/app/launch
+[3.887s] running install_egg_info
+[3.926s] removing '/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app-0.0.0-py3.12.egg-info' (and everything under it)
+[3.926s] Copying ../build/app/app.egg-info to /home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages/app-0.0.0-py3.12.egg-info
+[3.928s] running install_scripts
+[4.239s] Installing avoidance_node script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.241s] Installing gesture_control_node script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.242s] Installing line_following script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.244s] Installing qrcode script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.245s] Installing tracking script to /home/ubuntu/ros2_ws/src/install/app/lib/app
+[4.250s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/app/install.log'
+[4.919s] Invoked command in '/home/ubuntu/ros2_ws/src/app' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/app/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/app build --build-base /home/ubuntu/ros2_ws/src/build/app/build install --record /home/ubuntu/ros2_ws/src/build/app/install.log --single-version-externally-managed install_data

@@ -1,0 +1,22 @@
+[2.344s] Invoking command in '/home/ubuntu/ros2_ws/src/topic_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data
+[2.788s] running egg_info
+[2.816s] writing ../build/topic_demo/topic_demo.egg-info/PKG-INFO
+[2.864s] writing dependency_links to ../build/topic_demo/topic_demo.egg-info/dependency_links.txt
+[2.867s] writing entry points to ../build/topic_demo/topic_demo.egg-info/entry_points.txt
+[2.868s] writing requirements to ../build/topic_demo/topic_demo.egg-info/requires.txt
+[2.868s] writing top-level names to ../build/topic_demo/topic_demo.egg-info/top_level.txt
+[2.926s] reading manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+[2.927s] writing manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+[2.927s] running build
+[2.927s] running build_py
+[2.928s] running install
+[2.938s] running install_lib
+[2.968s] running install_data
+[2.968s] running install_egg_info
+[2.999s] removing '/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo-0.0.0-py3.12.egg-info' (and everything under it)
+[3.002s] Copying ../build/topic_demo/topic_demo.egg-info to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo-0.0.0-py3.12.egg-info
+[3.002s] running install_scripts
+[3.211s] Installing topic_custom_pub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+[3.212s] Installing topic_custom_sub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+[3.213s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/topic_demo/install.log'
+[3.393s] Invoked command in '/home/ubuntu/ros2_ws/src/topic_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data

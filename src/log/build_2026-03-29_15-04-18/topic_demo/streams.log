@@ -1,0 +1,42 @@
+[1.593s] Invoking command in '/home/ubuntu/ros2_ws/src/topic_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data
+[1.964s] running egg_info
+[1.964s] creating ../build/topic_demo/topic_demo.egg-info
+[1.990s] writing ../build/topic_demo/topic_demo.egg-info/PKG-INFO
+[1.991s] writing dependency_links to ../build/topic_demo/topic_demo.egg-info/dependency_links.txt
+[1.991s] writing entry points to ../build/topic_demo/topic_demo.egg-info/entry_points.txt
+[1.991s] writing requirements to ../build/topic_demo/topic_demo.egg-info/requires.txt
+[1.991s] writing top-level names to ../build/topic_demo/topic_demo.egg-info/top_level.txt
+[1.991s] writing manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+[2.044s] reading manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+[2.045s] writing manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+[2.045s] running build
+[2.045s] running build_py
+[2.045s] creating /home/ubuntu/ros2_ws/src/build/topic_demo/build
+[2.046s] creating /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib
+[2.046s] creating /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+[2.046s] copying topic_demo/topic_sub.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+[2.046s] copying topic_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+[2.046s] copying topic_demo/topic_pub.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+[2.046s] running install
+[2.056s] running install_lib
+[2.082s] creating /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+[2.082s] copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/topic_sub.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+[2.083s] copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+[2.083s] copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/topic_pub.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+[2.083s] byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/topic_sub.py to topic_sub.cpython-312.pyc
+[2.084s] Sorry: IndentationError: unexpected indent (topic_sub.py, line 27)
+[2.084s] byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/__init__.py to __init__.cpython-312.pyc
+[2.084s] byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/topic_pub.py to topic_pub.cpython-312.pyc
+[2.085s] running install_data
+[2.085s] creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index
+[2.085s] creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index
+[2.085s] creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index/packages
+[2.085s] copying resource/topic_demo -> /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index/packages
+[2.086s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo
+[2.086s] running install_egg_info
+[2.114s] Copying ../build/topic_demo/topic_demo.egg-info to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo-0.0.0-py3.12.egg-info
+[2.115s] running install_scripts
+[2.305s] Installing topic_custom_pub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+[2.305s] Installing topic_custom_sub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+[2.305s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/topic_demo/install.log'
+[2.438s] Invoked command in '/home/ubuntu/ros2_ws/src/topic_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/topic_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/topic_demo build --build-base /home/ubuntu/ros2_ws/src/build/topic_demo/build install --record /home/ubuntu/ros2_ws/src/build/topic_demo/install.log --single-version-externally-managed install_data

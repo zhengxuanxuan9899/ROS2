@@ -1,0 +1,41 @@
+[2.754s] Invoking command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data
+[3.306s] running egg_info
+[3.307s] creating ../build/DDS_qos_demo/DDS_qos_demo.egg-info
+[3.338s] writing ../build/DDS_qos_demo/DDS_qos_demo.egg-info/PKG-INFO
+[3.338s] writing dependency_links to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/dependency_links.txt
+[3.338s] writing entry points to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/entry_points.txt
+[3.338s] writing requirements to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/requires.txt
+[3.339s] writing top-level names to ../build/DDS_qos_demo/DDS_qos_demo.egg-info/top_level.txt
+[3.339s] writing manifest file '../build/DDS_qos_demo/DDS_qos_demo.egg-info/SOURCES.txt'
+[3.402s] reading manifest file '../build/DDS_qos_demo/DDS_qos_demo.egg-info/SOURCES.txt'
+[3.403s] writing manifest file '../build/DDS_qos_demo/DDS_qos_demo.egg-info/SOURCES.txt'
+[3.404s] running build
+[3.404s] running build_py
+[3.405s] creating /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build
+[3.405s] creating /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib
+[3.405s] creating /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo
+[3.406s] copying DDS_qos_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo
+[3.406s] copying DDS_qos_demo/DDS_qos_pub.py -> /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo
+[3.407s] copying DDS_qos_demo/DDS_qos_sub.py -> /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo
+[3.408s] running install
+[3.419s] running install_lib
+[3.449s] creating /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo
+[3.450s] copying /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo
+[3.451s] copying /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo/DDS_qos_pub.py -> /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo
+[3.451s] copying /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build/lib/DDS_qos_demo/DDS_qos_sub.py -> /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo
+[3.453s] byte-compiling /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo/__init__.py to __init__.cpython-312.pyc
+[3.453s] byte-compiling /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo/DDS_qos_pub.py to DDS_qos_pub.cpython-312.pyc
+[3.455s] byte-compiling /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo/DDS_qos_sub.py to DDS_qos_sub.cpython-312.pyc
+[3.456s] running install_data
+[3.456s] creating /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/ament_index
+[3.456s] creating /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/ament_index/resource_index
+[3.457s] creating /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/ament_index/resource_index/packages
+[3.458s] copying resource/DDS_qos_demo -> /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/ament_index/resource_index/packages
+[3.458s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/share/DDS_qos_demo
+[3.459s] running install_egg_info
+[3.492s] Copying ../build/DDS_qos_demo/DDS_qos_demo.egg-info to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages/DDS_qos_demo-0.0.0-py3.12.egg-info
+[3.494s] running install_scripts
+[3.780s] Installing DDS_qos_pub script to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/DDS_qos_demo
+[3.780s] Installing DDS_qos_sub script to /home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/DDS_qos_demo
+[3.782s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log'
+[4.359s] Invoked command in '/home/ubuntu/ros2_ws/src/DDS_qos_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/DDS_qos_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/DDS_qos_demo build --build-base /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/build install --record /home/ubuntu/ros2_ws/src/build/DDS_qos_demo/install.log --single-version-externally-managed install_data

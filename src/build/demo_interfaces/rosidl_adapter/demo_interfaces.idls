@@ -1,0 +1,3 @@
+/home/ubuntu/ros2_ws/src/build/demo_interfaces/rosidl_adapter/demo_interfaces:msg/String.idl
+/home/ubuntu/ros2_ws/src/build/demo_interfaces/rosidl_adapter/demo_interfaces:srv/AddInts.idl
+/home/ubuntu/ros2_ws/src/build/demo_interfaces/rosidl_adapter/demo_interfaces:action/FileDownload.idl

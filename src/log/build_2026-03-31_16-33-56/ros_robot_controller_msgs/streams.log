@@ -1,0 +1,930 @@
+[0.029s] Invoking command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs
+[0.211s] -- The C compiler identification is GNU 13.3.0
+[0.396s] -- The CXX compiler identification is GNU 13.3.0
+[0.445s] -- Detecting C compiler ABI info
+[0.751s] -- Detecting C compiler ABI info - done
+[0.779s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.780s] -- Detecting C compile features
+[0.780s] -- Detecting C compile features - done
+[0.807s] -- Detecting CXX compiler ABI info
+[1.180s] -- Detecting CXX compiler ABI info - done
+[1.214s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.219s] -- Detecting CXX compile features
+[1.220s] -- Detecting CXX compile features - done
+[1.224s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.710s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.016s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.108s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.141s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.185s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.242s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.313s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.354s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[5.378s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[10.168s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[12.482s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.523s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[13.630s] -- Found PythonExtra: /usr/bin/python3  
+[18.214s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[18.767s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[19.055s] -- Added test 'copyright' to check source files copyright and LICENSE
+[19.073s] -- Added test 'lint_cmake' to check CMake code style
+[19.085s] -- Added test 'xmllint' to check XML markup files
+[19.109s] -- Configuring done (19.1s)
+[19.601s] -- Generating done (0.4s)
+[19.797s] -- Build files have been written to: /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs
+[20.246s] Invoked command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs
+[20.247s] Invoking command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs -- -j4 -l4
+[20.596s] [  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[20.650s] [  0%] Built target ament_cmake_python_copy_ros_robot_controller_msgs
+[22.110s] running egg_info
+[22.113s] creating ros_robot_controller_msgs.egg-info
+[22.189s] writing ros_robot_controller_msgs.egg-info/PKG-INFO
+[22.192s] writing dependency_links to ros_robot_controller_msgs.egg-info/dependency_links.txt
+[22.193s] writing top-level names to ros_robot_controller_msgs.egg-info/top_level.txt
+[22.197s] writing manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[22.648s] reading manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[22.650s] writing manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[23.242s] [  0%] Built target ament_cmake_python_build_ros_robot_controller_msgs_egg
+[23.936s] [  0%] Built target ros_robot_controller_msgs__rosidl_generator_type_description
+[24.027s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[24.136s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[34.499s] [  1%] Built target ros_robot_controller_msgs__cpp
+[38.657s] [  1%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__description.c.o[0m
+[38.857s] [  1%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/button_state__description.c.o[0m
+[38.981s] [  2%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/button_state__functions.c.o[0m
+[39.315s] [  2%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/button_state__type_support.c.o[0m
+[39.497s] [  3%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_speed_control__description.c.o[0m
+[39.698s] [  3%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_speed_control__functions.c.o[0m
+[39.840s] [  4%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.c.o[0m
+[39.964s] [  4%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_speed_control__description.c.o[0m
+[40.092s] [  4%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_speed_control__functions.c.o[0m
+[40.250s] [  5%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.c.o[0m
+[40.379s] [  5%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/buzzer_state__description.c.o[0m
+[40.571s] [  6%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/buzzer_state__functions.c.o[0m
+[40.774s] [  6%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.c.o[0m
+[40.967s] [  7%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/led_state__description.c.o[0m
+[41.083s] [  7%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/led_state__functions.c.o[0m
+[41.269s] [  7%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/led_state__type_support.c.o[0m
+[41.470s] [  8%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_state__description.c.o[0m
+[41.701s] [  8%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_state__functions.c.o[0m
+[41.912s] [  9%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_state__type_support.c.o[0m
+[42.042s] [  9%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_state__description.c.o[0m
+[42.213s] [ 10%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_state__functions.c.o[0m
+[42.424s] [ 10%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_state__type_support.c.o[0m
+[42.619s] [ 10%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__description.c.o[0m
+[42.781s] [ 11%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__functions.c.o[0m
+[43.093s] [ 11%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.c.o[0m
+[43.274s] [ 12%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/sbus__description.c.o[0m
+[43.479s] [ 12%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/sbus__functions.c.o[0m
+[43.802s] [ 13%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/sbus__type_support.c.o[0m
+[43.974s] [ 13%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/oled_state__description.c.o[0m
+[44.137s] [ 13%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/oled_state__functions.c.o[0m
+[44.414s] [ 14%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/oled_state__type_support.c.o[0m
+[44.493s] [ 14%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__description.c.o[0m
+[44.598s] [ 15%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__functions.c.o[0m
+[44.743s] [ 15%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.c.o[0m
+[44.906s] [ 16%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_states__description.c.o[0m
+[45.010s] [ 16%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_states__functions.c.o[0m
+[45.156s] [ 16%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.c.o[0m
+[45.257s] [ 17%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_state__description.c.o[0m
+[45.433s] [ 17%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_state__functions.c.o[0m
+[45.647s] [ 18%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.c.o[0m
+[45.841s] [ 18%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servo_position__description.c.o[0m
+[45.958s] [ 19%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servo_position__functions.c.o[0m
+[46.165s] [ 19%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servo_position__type_support.c.o[0m
+[46.356s] [ 19%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servos_position__description.c.o[0m
+[46.633s] [ 20%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servos_position__functions.c.o[0m
+[46.850s] [ 20%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servos_position__type_support.c.o[0m
+[46.965s] [ 21%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__description.c.o[0m
+[47.075s] [ 21%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__functions.c.o[0m
+[47.215s] [ 22%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.c.o[0m
+[47.320s] [ 22%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__description.c.o[0m
+[47.493s] [ 22%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__functions.c.o[0m
+[47.900s] [ 23%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.c.o[0m
+[48.115s] [ 23%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__description.c.o[0m
+[48.237s] [ 24%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__functions.c.o[0m
+[48.393s] [ 24%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.c.o[0m
+[48.519s] [ 25%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__description.c.o[0m
+[48.731s] [ 25%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__functions.c.o[0m
+[48.985s] [ 25%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.c.o[0m
+[49.135s] [ 26%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__description.c.o[0m
+[49.318s] [ 26%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__functions.c.o[0m
+[49.705s] [ 27%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.c.o[0m
+[49.843s] [ 27%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.c.o[0m
+[49.994s] [ 28%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__functions.c.o[0m
+[50.178s] [ 28%] [32m[1mLinking C shared library libros_robot_controller_msgs__rosidl_generator_c.so[0m
+[50.458s] [ 28%] Built target ros_robot_controller_msgs__rosidl_generator_c
+[50.516s] [ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[52.863s] [ 29%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/bus_servo_state__type_support.cpp.o[0m
+[53.802s] [ 29%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/button_state__type_support.cpp.o[0m
+[54.982s] [ 30%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motor_speed_control__type_support.cpp.o[0m
+[56.401s] [ 30%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motors_speed_control__type_support.cpp.o[0m
+[57.744s] [ 30%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/buzzer_state__type_support.cpp.o[0m
+[58.825s] [ 31%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/led_state__type_support.cpp.o[0m
+[60.372s] [ 31%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motor_state__type_support.cpp.o[0m
+[62.012s] [ 32%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motors_state__type_support.cpp.o[0m
+[63.109s] [ 32%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/pwm_servo_state__type_support.cpp.o[0m
+[64.232s] [ 32%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/sbus__type_support.cpp.o[0m
+[65.538s] [ 33%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/oled_state__type_support.cpp.o[0m
+[66.948s] [ 33%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/set_bus_servo_state__type_support.cpp.o[0m
+[67.937s] [ 34%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/rgb_states__type_support.cpp.o[0m
+[68.820s] [ 34%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/rgb_state__type_support.cpp.o[0m
+[69.796s] [ 35%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/servo_position__type_support.cpp.o[0m
+[70.650s] [ 35%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/servos_position__type_support.cpp.o[0m
+[71.546s] [ 35%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/set_pwm_servo_state__type_support.cpp.o[0m
+[72.465s] [ 36%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/get_bus_servo_cmd__type_support.cpp.o[0m
+[73.423s] [ 36%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/get_pwm_servo_cmd__type_support.cpp.o[0m
+[74.489s] [ 37%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/srv/get_bus_servo_state__type_support.cpp.o[0m
+[76.069s] [ 37%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/srv/get_pwm_servo_state__type_support.cpp.o[0m
+[77.743s] [ 38%] [32m[1mLinking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_cpp.so[0m
+[78.121s] [ 38%] Built target ros_robot_controller_msgs__rosidl_typesupport_cpp
+[78.155s] [ 39%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[80.680s] [ 39%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.c.o[0m
+[80.797s] [ 40%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/button_state__type_support.c.o[0m
+[80.870s] [ 40%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.c.o[0m
+[80.939s] [ 40%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.c.o[0m
+[81.014s] [ 41%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.c.o[0m
+[81.085s] [ 41%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/led_state__type_support.c.o[0m
+[81.156s] [ 42%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motor_state__type_support.c.o[0m
+[81.227s] [ 42%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motors_state__type_support.c.o[0m
+[81.301s] [ 43%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.c.o[0m
+[81.382s] [ 43%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/sbus__type_support.c.o[0m
+[81.462s] [ 43%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/oled_state__type_support.c.o[0m
+[81.536s] [ 44%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.c.o[0m
+[81.611s] [ 44%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.c.o[0m
+[81.688s] [ 45%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.c.o[0m
+[81.762s] [ 45%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/servo_position__type_support.c.o[0m
+[81.831s] [ 46%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/servos_position__type_support.c.o[0m
+[81.905s] [ 46%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.c.o[0m
+[81.985s] [ 46%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.c.o[0m
+[82.057s] [ 47%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.c.o[0m
+[82.127s] [ 47%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.c.o[0m
+[82.226s] [ 48%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.c.o[0m
+[82.325s] [ 48%] [32m[1mLinking C shared library libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so[0m
+[82.451s] [ 48%] Built target ros_robot_controller_msgs__rosidl_typesupport_introspection_c
+[82.472s] [ 48%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[83.691s] [ 49%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/bus_servo_state__type_support.cpp.o[0m
+[83.772s] [ 49%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/button_state__type_support.cpp.o[0m
+[83.852s] [ 50%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motor_speed_control__type_support.cpp.o[0m
+[83.926s] [ 50%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motors_speed_control__type_support.cpp.o[0m
+[83.998s] [ 51%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/buzzer_state__type_support.cpp.o[0m
+[84.070s] [ 51%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/led_state__type_support.cpp.o[0m
+[84.143s] [ 51%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motor_state__type_support.cpp.o[0m
+[84.216s] [ 52%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motors_state__type_support.cpp.o[0m
+[84.289s] [ 52%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/pwm_servo_state__type_support.cpp.o[0m
+[84.361s] [ 53%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/sbus__type_support.cpp.o[0m
+[84.433s] [ 53%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/oled_state__type_support.cpp.o[0m
+[84.508s] [ 54%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/set_bus_servo_state__type_support.cpp.o[0m
+[84.582s] [ 54%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/rgb_states__type_support.cpp.o[0m
+[84.655s] [ 54%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/rgb_state__type_support.cpp.o[0m
+[84.728s] [ 55%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/servo_position__type_support.cpp.o[0m
+[84.815s] [ 55%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/servos_position__type_support.cpp.o[0m
+[84.890s] [ 56%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/set_pwm_servo_state__type_support.cpp.o[0m
+[84.967s] [ 56%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/get_bus_servo_cmd__type_support.cpp.o[0m
+[85.042s] [ 57%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/get_pwm_servo_cmd__type_support.cpp.o[0m
+[85.119s] [ 57%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/srv/get_bus_servo_state__type_support.cpp.o[0m
+[85.203s] [ 57%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/srv/get_pwm_servo_state__type_support.cpp.o[0m
+[85.287s] [ 58%] [32m[1mLinking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_c.so[0m
+[85.375s] [ 58%] Built target ros_robot_controller_msgs__rosidl_typesupport_c
+[85.396s] [ 59%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[87.235s] [ 59%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.cpp.o[0m
+[87.883s] [ 59%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/button_state__type_support.cpp.o[0m
+[88.403s] [ 60%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.cpp.o[0m
+[88.909s] [ 60%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.cpp.o[0m
+[89.474s] [ 61%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.cpp.o[0m
+[90.005s] [ 61%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/led_state__type_support.cpp.o[0m
+[90.538s] [ 62%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motor_state__type_support.cpp.o[0m
+[91.070s] [ 62%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motors_state__type_support.cpp.o[0m
+[91.631s] [ 62%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.cpp.o[0m
+[92.268s] [ 63%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/sbus__type_support.cpp.o[0m
+[92.835s] [ 63%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/oled_state__type_support.cpp.o[0m
+[93.358s] [ 64%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.cpp.o[0m
+[94.114s] [ 64%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.cpp.o[0m
+[94.678s] [ 65%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.cpp.o[0m
+[95.215s] [ 65%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/servo_position__type_support.cpp.o[0m
+[95.732s] [ 65%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/servos_position__type_support.cpp.o[0m
+[96.313s] [ 66%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.cpp.o[0m
+[97.049s] [ 66%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.cpp.o[0m
+[97.577s] [ 67%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.cpp.o[0m
+[98.096s] [ 67%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.cpp.o[0m
+[99.232s] [ 68%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.cpp.o[0m
+[100.380s] [ 68%] [32m[1mLinking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[100.641s] [ 68%] Built target ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp
+[100.662s] [ 69%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[102.945s] [ 69%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/bus_servo_state__type_support.cpp.o[0m
+[103.910s] [ 69%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motor_speed_control__type_support.cpp.o[0m
+[104.703s] [ 70%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motors_speed_control__type_support.cpp.o[0m
+[105.541s] [ 70%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/buzzer_state__type_support.cpp.o[0m
+[106.301s] [ 70%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/led_state__type_support.cpp.o[0m
+[107.051s] [ 71%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motor_state__type_support.cpp.o[0m
+[107.755s] [ 71%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motors_state__type_support.cpp.o[0m
+[108.509s] [ 72%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/pwm_servo_state__type_support.cpp.o[0m
+[109.304s] [ 72%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/sbus__type_support.cpp.o[0m
+[110.105s] [ 73%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/oled_state__type_support.cpp.o[0m
+[110.892s] [ 73%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/set_bus_servo_state__type_support.cpp.o[0m
+[111.804s] [ 74%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/rgb_states__type_support.cpp.o[0m
+[111.804s] [ 74%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/button_state__type_support.cpp.o[0m
+[112.859s] [ 75%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/rgb_state__type_support.cpp.o[0m
+[113.116s] [ 75%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/servo_position__type_support.cpp.o[0m
+[113.254s] [ 76%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/servos_position__type_support.cpp.o[0m
+[114.495s] [ 76%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/set_pwm_servo_state__type_support.cpp.o[0m
+[114.957s] [ 77%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/get_bus_servo_cmd__type_support.cpp.o[0m
+[115.289s] [ 77%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/get_pwm_servo_cmd__type_support.cpp.o[0m
+[116.812s] [ 78%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/srv/detail/dds_fastrtps/get_pwm_servo_state__type_support.cpp.o[0m
+[116.826s] [ 78%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/srv/detail/dds_fastrtps/get_bus_servo_state__type_support.cpp.o[0m
+[118.995s] [ 78%] [32m[1mLinking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[119.253s] [ 78%] Built target ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp
+[119.273s] [ 78%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[121.557s] [ 79%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support_c.cpp.o[0m
+[121.557s] [ 79%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/button_state__type_support_c.cpp.o[0m
+[122.352s] [ 80%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support_c.cpp.o[0m
+[122.370s] [ 80%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support_c.cpp.o[0m
+[123.146s] [ 81%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/led_state__type_support_c.cpp.o[0m
+[123.171s] [ 81%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motor_state__type_support_c.cpp.o[0m
+[123.912s] [ 81%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motors_state__type_support_c.cpp.o[0m
+[123.939s] [ 82%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support_c.cpp.o[0m
+[124.701s] [ 82%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/sbus__type_support_c.cpp.o[0m
+[124.719s] [ 83%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/oled_state__type_support_c.cpp.o[0m
+[125.477s] [ 83%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support_c.cpp.o[0m
+[125.483s] [ 84%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/rgb_states__type_support_c.cpp.o[0m
+[126.254s] [ 84%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/rgb_state__type_support_c.cpp.o[0m
+[126.266s] [ 84%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/servo_position__type_support_c.cpp.o[0m
+[127.019s] [ 85%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support_c.cpp.o[0m
+[127.020s] [ 85%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/servos_position__type_support_c.cpp.o[0m
+[127.048s] [ 85%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support_c.cpp.o[0m
+[127.957s] [ 86%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support_c.cpp.o[0m
+[127.957s] [ 86%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support_c.cpp.o[0m
+[128.018s] [ 87%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support_c.cpp.o[0m
+[128.038s] [ 87%] [32mBuilding CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support_c.cpp.o[0m
+[129.424s] [ 87%] [32m[1mLinking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[129.661s] [ 87%] Built target ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c
+[129.701s] [ 87%] Built target ros_robot_controller_msgs
+[129.739s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[132.370s] [ 87%] Built target ros_robot_controller_msgs__py
+[132.414s] [ 88%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motor_speed_control_s.c.o[0m
+[132.415s] [ 88%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motors_speed_control_s.c.o[0m
+[132.416s] [ 88%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_button_state_s.c.o[0m
+[132.418s] [ 89%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_bus_servo_state_s.c.o[0m
+[132.745s] [ 89%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_buzzer_state_s.c.o[0m
+[132.780s] [ 90%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_led_state_s.c.o[0m
+[132.798s] [ 90%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motor_state_s.c.o[0m
+[133.110s] [ 91%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motors_state_s.c.o[0m
+[133.148s] [ 91%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_pwm_servo_state_s.c.o[0m
+[133.155s] [ 91%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_sbus_s.c.o[0m
+[133.374s] [ 92%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_oled_state_s.c.o[0m
+[133.454s] [ 92%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_set_bus_servo_state_s.c.o[0m
+[133.511s] [ 93%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_rgb_states_s.c.o[0m
+[133.584s] [ 93%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_rgb_state_s.c.o[0m
+[133.736s] [ 94%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_servo_position_s.c.o[0m
+[133.851s] [ 94%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_set_pwm_servo_state_s.c.o[0m
+[133.852s] [ 94%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_servos_position_s.c.o[0m
+[133.914s] [ 95%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_get_bus_servo_cmd_s.c.o[0m
+[134.023s] [ 95%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd_s.c.o[0m
+[134.164s] [ 96%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/srv/_get_bus_servo_state_s.c.o[0m
+[134.179s] [ 96%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/srv/_get_pwm_servo_state_s.c.o[0m
+[134.478s] [ 97%] [32m[1mLinking C shared library libros_robot_controller_msgs__rosidl_generator_py.so[0m
+[134.588s] [ 97%] Built target ros_robot_controller_msgs__rosidl_generator_py
+[134.629s] [ 97%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[134.630s] [ 97%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[134.630s] [ 97%] [32mBuilding C object CMakeFiles/ros_robot_controller_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[134.994s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.so[0m
+[135.006s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[135.012s] [100%] [32m[1mLinking C shared module rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[135.066s] [100%] Built target ros_robot_controller_msgs_s__rosidl_typesupport_c
+[135.078s] [100%] Built target ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c
+[135.084s] [100%] Built target ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c
+[135.108s] Invoked command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs -- -j4 -l4
+[135.110s] Invoking command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs
+[135.126s] -- Install configuration: ""
+[135.126s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ament_index/resource_index/rosidl_interfaces/ros_robot_controller_msgs
+[135.127s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BusServoState.json
+[135.127s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ButtonState.json
+[135.127s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorSpeedControl.json
+[135.127s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsSpeedControl.json
+[135.127s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BuzzerState.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/LedState.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorState.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsState.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/PWMServoState.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/Sbus.json
+[135.128s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/OLEDState.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetBusServoState.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBStates.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBState.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServoPosition.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServosPosition.json
+[135.129s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetPWMServoState.json
+[135.130s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetBusServoCmd.json
+[135.130s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetPWMServoCmd.json
+[135.130s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState.json
+[135.130s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState.json
+[135.130s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_state.h
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_pwm_servo_state.h
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/led_state.h
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servos_position.h
+[135.131s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_bus_servo_cmd.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_state.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_bus_servo_state.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_pwm_servo_cmd.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_speed_control.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/button_state.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/pwm_servo_state.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_generator_c__visibility_control.h
+[135.132s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/bus_servo_state.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__struct.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__functions.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__functions.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__functions.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.h
+[135.133s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.c
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.h
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.c
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__functions.h
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__functions.c
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__functions.c
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__struct.h
+[135.134s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__functions.h
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__struct.h
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.c
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__description.c
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.h
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.c
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__functions.c
+[135.135s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__description.c
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__functions.h
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__functions.c
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__struct.h
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__description.c
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__description.c
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__functions.h
+[135.136s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.c
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__struct.h
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.h
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__functions.c
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__description.c
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__functions.c
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__functions.h
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__description.c
+[135.137s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.c
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.c
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.h
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__functions.h
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__functions.h
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.c
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__struct.h
+[135.138s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__description.c
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__struct.h
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__description.c
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__description.c
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__description.c
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.h
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.c
+[135.139s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__functions.h
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.h
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.h
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.c
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.h
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__functions.c
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.h
+[135.140s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.c
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__functions.c
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.h
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__description.c
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.h
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.h
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__functions.c
+[135.141s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.c
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__description.c
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__functions.h
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.c
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__functions.c
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__struct.h
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__functions.c
+[135.142s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__struct.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__struct.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__struct.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__description.c
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__struct.h
+[135.143s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__functions.h
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__description.c
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.c
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__functions.c
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__struct.h
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__functions.c
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__functions.c
+[135.144s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.h
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__description.c
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__struct.h
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__functions.c
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__struct.h
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.h
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__description.c
+[135.145s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__functions.c
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__functions.h
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__functions.h
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__functions.c
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__functions.c
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__functions.h
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__functions.h
+[135.146s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__functions.c
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.c
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__struct.h
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__struct.h
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.h
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.c
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__struct.h
+[135.147s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__description.c
+[135.148s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__struct.h
+[135.148s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__functions.h
+[135.148s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.c
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__description.c
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__description.c
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.c
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.c
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.h
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__functions.h
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/oled_state.h
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_states.h
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servo_position.h
+[135.149s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_state.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/sbus.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/buzzer_state.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_speed_control.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_pwm_servo_state.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_bus_servo_state.h
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.150s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__functions.c
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__description.c
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__struct.h
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.c
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.h
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.c
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__struct.h
+[135.151s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__functions.h
+[135.152s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__functions.c
+[135.152s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__functions.h
+[135.152s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.h
+[135.152s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__description.c
+[135.152s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/library_path.sh
+[135.153s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/library_path.dsv
+[135.153s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_c.so
+[135.154s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_c.so" to ""
+[135.154s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.154s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.154s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[135.155s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_fastrtps_c.h
+[135.155s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_fastrtps_c.h
+[135.156s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.157s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.157s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[135.158s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so
+[135.159s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[135.159s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.159s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.159s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/buzzer_state.hpp
+[135.159s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_speed_control.hpp
+[135.159s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_bus_servo_state.hpp
+[135.159s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/oled_state.hpp
+[135.159s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servos_position.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_state.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_state.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/pwm_servo_state.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/bus_servo_state.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servo_position.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_pwm_servo_cmd.hpp
+[135.160s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/led_state.hpp
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_states.hpp
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_state.hpp
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_pwm_servo_state.hpp
+[135.161s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__struct.hpp
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__struct.hpp
+[135.161s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__builder.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__builder.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__builder.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__builder.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__struct.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__traits.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__struct.hpp
+[135.162s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__struct.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__struct.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__traits.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__traits.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__traits.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__builder.hpp
+[135.163s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__struct.hpp
+[135.164s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__struct.hpp
+[135.164s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.hpp
+[135.164s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__struct.hpp
+[135.164s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__struct.hpp
+[135.164s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__traits.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__builder.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__struct.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__builder.hpp
+[135.165s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__traits.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__builder.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__builder.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__struct.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__traits.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.hpp
+[135.166s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__builder.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__builder.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__builder.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__builder.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__builder.hpp
+[135.167s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__builder.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__traits.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__traits.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__traits.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__struct.hpp
+[135.168s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__struct.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__traits.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__traits.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__traits.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__builder.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__struct.hpp
+[135.169s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__traits.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__builder.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__traits.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__traits.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__builder.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.hpp
+[135.170s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__traits.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__struct.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__builder.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__struct.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.hpp
+[135.171s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__struct.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__struct.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__traits.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__traits.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_speed_control.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/sbus.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_bus_servo_cmd.hpp
+[135.172s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/button_state.hpp
+[135.173s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_pwm_servo_state.hpp
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_bus_servo_state.hpp
+[135.173s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__struct.hpp
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.hpp
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__builder.hpp
+[135.173s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__struct.hpp
+[135.174s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__traits.hpp
+[135.174s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.hpp
+[135.174s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__traits.hpp
+[135.174s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__builder.hpp
+[135.174s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.174s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.174s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[135.175s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.175s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_fastrtps_cpp.hpp
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__rosidl_typesupport_fastrtps_cpp.hpp
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/dds_fastrtps
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_fastrtps_cpp.hpp
+[135.176s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.177s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.177s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.177s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.177s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[135.177s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.178s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.178s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/dds_fastrtps
+[135.178s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so
+[135.181s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[135.181s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.181s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.181s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[135.182s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_introspection_c.h
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.c
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.c
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_introspection_c.h
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.c
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.c
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_introspection_c.h
+[135.182s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_introspection_c.h
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_introspection_c.h
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_introspection_c.h
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_introspection_c.h
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.c
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_introspection_c.h
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.c
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.c
+[135.183s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_introspection_c.h
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_introspection_c.h
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.c
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.c
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_introspection_c.h
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__rosidl_typesupport_introspection_c.h
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.c
+[135.184s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.c
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_introspection_c.h
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.c
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.c
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.c
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_introspection_c.h
+[135.185s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_c.h
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_introspection_c.h
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.c
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.c
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.c
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.c
+[135.186s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.c
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_introspection_c.h
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__rosidl_typesupport_introspection_c.h
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_introspection_c.h
+[135.187s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.187s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.c
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_introspection_c.h
+[135.187s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.c
+[135.188s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_introspection_c.h
+[135.188s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so
+[135.189s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so" to ""
+[135.189s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_c.so
+[135.190s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_c.so" to ""
+[135.190s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs
+[135.190s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg
+[135.190s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail
+[135.190s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.cpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_introspection_cpp.hpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_introspection_cpp.hpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_introspection_cpp.hpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.cpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_introspection_cpp.hpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.cpp
+[135.191s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.cpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__rosidl_typesupport_introspection_cpp.hpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_introspection_cpp.hpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__rosidl_typesupport_introspection_cpp.hpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_speed_control__type_support.cpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.cpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.cpp
+[135.192s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.cpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.cpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_cpp.hpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.cpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_introspection_cpp.hpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.cpp
+[135.193s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_introspection_cpp.hpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.cpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.cpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_introspection_cpp.hpp
+[135.194s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.cpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_introspection_cpp.hpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.cpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_introspection_cpp.hpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.cpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.cpp
+[135.195s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_introspection_cpp.hpp
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_introspection_cpp.hpp
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_speed_control__type_support.cpp
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.cpp
+[135.196s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv
+[135.196s] -- Up-to-date: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.cpp
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.196s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[135.197s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.cpp
+[135.197s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so
+[135.199s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[135.200s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_cpp.so
+[135.201s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_cpp.so" to ""
+[135.201s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/pythonpath.sh
+[135.201s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/pythonpath.dsv
+[135.202s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs-0.0.0-py3.12.egg-info
+[135.202s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[135.202s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[135.202s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[135.202s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.so
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_speed_control_s.c
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state.py
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_states.py
+[135.203s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_state.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_state.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_button_state_s.c
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/__init__.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_speed_control.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_led_state.py
+[135.204s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_state.py
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_bus_servo_state_s.c
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_states_s.c
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_state_s.c
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_oled_state.py
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state_s.c
+[135.205s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_sbus_s.c
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_sbus.py
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_pwm_servo_state.py
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servos_position_s.c
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_oled_state_s.c
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servo_position.py
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state.py
+[135.206s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_pwm_servo_state_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_button_state.py
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_state_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_state_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_buzzer_state.py
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_led_state_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_buzzer_state_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd_s.c
+[135.207s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_speed_control_s.c
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_bus_servo_state.py
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_speed_control.py
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servo_position_s.c
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servos_position.py
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state_s.c
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd_s.c
+[135.208s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd.py
+[135.209s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/__init__.py
+[135.209s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_c.c
+[135.209s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv
+[135.209s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state.py
+[135.209s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state_s.c
+[135.210s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/__init__.py
+[135.210s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state_s.c
+[135.210s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state.py
+[135.210s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[135.210s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.so
+[135.211s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[135.211s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.so
+[135.317s] Listing '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs'...
+[135.317s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/__init__.py'...
+[135.318s] Listing '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/__init__.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_bus_servo_state.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_button_state.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_buzzer_state.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_led_state.py'...
+[135.318s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_speed_control.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motor_state.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_speed_control.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_motors_state.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_oled_state.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_pwm_servo_state.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_state.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_rgb_states.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_sbus.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servo_position.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_servos_position.py'...
+[135.319s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state.py'...
+[135.320s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state.py'...
+[135.320s] Listing '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv'...
+[135.320s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/__init__.py'...
+[135.320s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state.py'...
+[135.320s] Compiling '/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state.py'...
+[135.333s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.so
+[135.334s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[135.334s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.so
+[135.335s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[135.335s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.so
+[135.336s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/python3.12/site-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.so" to ""
+[135.336s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_py.so
+[135.338s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_py.so" to ""
+[135.338s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BusServoState.idl
+[135.338s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ButtonState.idl
+[135.338s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorSpeedControl.idl
+[135.338s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsSpeedControl.idl
+[135.339s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BuzzerState.idl
+[135.339s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/LedState.idl
+[135.339s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorState.idl
+[135.339s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsState.idl
+[135.340s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/PWMServoState.idl
+[135.340s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/Sbus.idl
+[135.340s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/OLEDState.idl
+[135.340s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetBusServoState.idl
+[135.341s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBStates.idl
+[135.341s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBState.idl
+[135.341s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServoPosition.idl
+[135.341s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServosPosition.idl
+[135.342s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetPWMServoState.idl
+[135.342s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetBusServoCmd.idl
+[135.342s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetPWMServoCmd.idl
+[135.342s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState.idl
+[135.343s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState.idl
+[135.343s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BusServoState.msg
+[135.343s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ButtonState.msg
+[135.343s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorSpeedControl.msg
+[135.344s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsSpeedControl.msg
+[135.344s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BuzzerState.msg
+[135.344s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/LedState.msg
+[135.344s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorState.msg
+[135.345s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsState.msg
+[135.345s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/PWMServoState.msg
+[135.345s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/Sbus.msg
+[135.346s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/OLEDState.msg
+[135.346s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetBusServoState.msg
+[135.346s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBStates.msg
+[135.346s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBState.msg
+[135.347s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServoPosition.msg
+[135.347s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServosPosition.msg
+[135.347s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetPWMServoState.msg
+[135.347s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetBusServoCmd.msg
+[135.348s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetPWMServoCmd.msg
+[135.348s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState.srv
+[135.348s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState.srv
+[135.348s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ament_index/resource_index/package_run_dependencies/ros_robot_controller_msgs
+[135.349s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ament_index/resource_index/parent_prefix_path/ros_robot_controller_msgs
+[135.349s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/ament_prefix_path.sh
+[135.349s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/ament_prefix_path.dsv
+[135.350s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/path.sh
+[135.350s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/path.dsv
+[135.350s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.bash
+[135.350s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.sh
+[135.351s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.zsh
+[135.351s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.dsv
+[135.351s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv
+[135.352s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ament_index/resource_index/packages/ros_robot_controller_msgs
+[135.352s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cExport.cmake
+[135.352s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cExport-noconfig.cmake
+[135.352s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[135.353s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[135.353s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cppExport.cmake
+[135.353s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[135.354s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[135.354s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cExport.cmake
+[135.354s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[135.354s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cExport.cmake
+[135.355s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[135.355s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[135.355s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[135.356s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cppExport.cmake
+[135.356s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[135.356s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_pyExport.cmake
+[135.356s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_pyExport-noconfig.cmake
+[135.357s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake-extras.cmake
+[135.357s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[135.357s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[135.357s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[135.358s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[135.358s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[135.358s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[135.359s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgsConfig.cmake
+[135.359s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgsConfig-version.cmake
+[135.359s] -- Installing: /home/ubuntu/ros2_ws/src/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.xml
+[135.364s] Invoked command in '/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ubuntu/ros2_ws/install/topic_demo:/home/ubuntu/ros2_ws/install/service_demo:/home/ubuntu/ros2_ws/install/param_demo:/home/ubuntu/ros2_ws/install/launch_demo:/home/ubuntu/ros2_ws/install/hello_world_demo:/home/ubuntu/ros2_ws/install/action_demo:/home/ubuntu/ros2_ws/install/DDS_qos_demo:/home/ubuntu/ros2_ws/src/install/topic_demo:/home/ubuntu/ros2_ws/src/install/service_demo:/home/ubuntu/ros2_ws/src/install/param_demo:/home/ubuntu/ros2_ws/src/install/hello_world_demo:/home/ubuntu/ros2_ws/src/install/action_demo:/home/ubuntu/ros2_ws/src/install/DDS_qos_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs

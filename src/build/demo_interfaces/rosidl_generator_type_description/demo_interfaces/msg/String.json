@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "demo_interfaces/msg/String",
+      "fields": [
+        {
+          "name": "data",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "demo_interfaces/msg/String",
+      "hash_string": "RIHS01_6c265dde1874d33ceb72f67e41ff4ca139ed573833de8d29b3438e3e9043a11c"
+    }
+  ]
+}

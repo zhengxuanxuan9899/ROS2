@@ -1,0 +1,59 @@
+[2.639s] Invoking command in '/home/ubuntu/ros2_ws/src/example': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data
+[3.299s] running egg_info
+[3.300s] creating ../build/example/example.egg-info
+[3.362s] writing ../build/example/example.egg-info/PKG-INFO
+[3.364s] writing dependency_links to ../build/example/example.egg-info/dependency_links.txt
+[3.364s] writing requirements to ../build/example/example.egg-info/requires.txt
+[3.365s] writing top-level names to ../build/example/example.egg-info/top_level.txt
+[3.365s] writing manifest file '../build/example/example.egg-info/SOURCES.txt'
+[3.447s] reading manifest file '../build/example/example.egg-info/SOURCES.txt'
+[3.450s] writing manifest file '../build/example/example.egg-info/SOURCES.txt'
+[3.451s] running build
+[3.452s] running build_py
+[3.453s] creating /home/ubuntu/ros2_ws/src/build/example/build
+[3.455s] creating /home/ubuntu/ros2_ws/src/build/example/build/lib
+[3.456s] creating /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.457s] copying example/face_tracking.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.458s] copying example/color_warning.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.460s] copying example/color_position_recognition.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.461s] copying example/color_recognize.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.463s] copying example/gesture_control_node.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.464s] copying example/__init__.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.466s] copying example/signpost.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.468s] copying example/line_follower.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.470s] copying example/hand_trajectory_node.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.472s] copying example/self_segmentation.py -> /home/ubuntu/ros2_ws/src/build/example/build/lib/example
+[3.472s] running install
+[3.485s] running install_lib
+[3.520s] creating /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.521s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/face_tracking.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.525s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/color_warning.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.526s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/color_position_recognition.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.526s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/color_recognize.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.527s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/gesture_control_node.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.528s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/__init__.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.531s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/signpost.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.532s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/line_follower.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.533s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/hand_trajectory_node.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.533s] copying /home/ubuntu/ros2_ws/src/build/example/build/lib/example/self_segmentation.py -> /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example
+[3.533s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/face_tracking.py to face_tracking.cpython-312.pyc
+[3.533s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/color_warning.py to color_warning.cpython-312.pyc
+[3.533s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/color_position_recognition.py to color_position_recognition.cpython-312.pyc
+[3.536s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/color_recognize.py to color_recognize.cpython-312.pyc
+[3.542s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/gesture_control_node.py to gesture_control_node.cpython-312.pyc
+[3.545s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/__init__.py to __init__.cpython-312.pyc
+[3.548s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/signpost.py to signpost.cpython-312.pyc
+[3.549s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/line_follower.py to line_follower.cpython-312.pyc
+[3.554s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/hand_trajectory_node.py to hand_trajectory_node.cpython-312.pyc
+[3.563s] byte-compiling /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example/self_segmentation.py to self_segmentation.cpython-312.pyc
+[3.564s] running install_data
+[3.565s] creating /home/ubuntu/ros2_ws/src/install/example/share/ament_index
+[3.568s] creating /home/ubuntu/ros2_ws/src/install/example/share/ament_index/resource_index
+[3.569s] creating /home/ubuntu/ros2_ws/src/install/example/share/ament_index/resource_index/packages
+[3.570s] copying resource/example -> /home/ubuntu/ros2_ws/src/install/example/share/ament_index/resource_index/packages
+[3.571s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/example/share/example
+[3.571s] running install_egg_info
+[3.615s] Copying ../build/example/example.egg-info to /home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages/example-0.0.0-py3.12.egg-info
+[3.616s] running install_scripts
+[3.895s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/example/install.log'
+[4.156s] Invoked command in '/home/ubuntu/ros2_ws/src/example' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/example/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example build --build-base /home/ubuntu/ros2_ws/src/build/example/build install --record /home/ubuntu/ros2_ws/src/build/example/install.log --single-version-externally-managed install_data

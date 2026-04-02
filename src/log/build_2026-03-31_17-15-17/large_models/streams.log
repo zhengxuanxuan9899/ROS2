@@ -1,0 +1,29 @@
+[2.355s] Invoking command in '/home/ubuntu/ros2_ws/src/large_models': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data
+[2.939s] running egg_info
+[2.977s] writing ../build/large_models/large_models.egg-info/PKG-INFO
+[2.977s] writing dependency_links to ../build/large_models/large_models.egg-info/dependency_links.txt
+[2.984s] writing entry points to ../build/large_models/large_models.egg-info/entry_points.txt
+[2.986s] writing requirements to ../build/large_models/large_models.egg-info/requires.txt
+[2.987s] writing top-level names to ../build/large_models/large_models.egg-info/top_level.txt
+[3.072s] reading manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+[3.075s] writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+[3.077s] running build
+[3.077s] running build_py
+[3.080s] running install
+[3.097s] running install_lib
+[3.179s] running install_data
+[3.183s] running install_egg_info
+[3.248s] removing '/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info' (and everything under it)
+[3.250s] Copying ../build/large_models/large_models.egg-info to /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info
+[3.253s] running install_scripts
+[3.560s] Installing agent_process script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.563s] Installing llm_color_track script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.567s] Installing llm_control_move script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.568s] Installing llm_visual_patrol script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.571s] Installing tts_node script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.572s] Installing vllm_obstacle_avoidance script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.572s] Installing vllm_smart_housekeeper script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.573s] Installing vllm_with_camera script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.573s] Installing vocal_detect script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+[3.576s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/large_models/install.log'
+[3.725s] Invoked command in '/home/ubuntu/ros2_ws/src/large_models' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/large_models/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv-claw-car) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/large_models build --build-base /home/ubuntu/ros2_ws/src/build/large_models/build install --record /home/ubuntu/ros2_ws/src/build/large_models/install.log --single-version-externally-managed install_data

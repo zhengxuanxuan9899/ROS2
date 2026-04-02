@@ -1,0 +1,16 @@
+setup.py
+large_models_msgs/__init__.py
+large_models_msgs.egg-info/PKG-INFO
+large_models_msgs.egg-info/SOURCES.txt
+large_models_msgs.egg-info/dependency_links.txt
+large_models_msgs.egg-info/top_level.txt
+large_models_msgs/msg/__init__.py
+large_models_msgs/msg/_agent_result.py
+large_models_msgs/msg/_transport.py
+large_models_msgs/srv/__init__.py
+large_models_msgs/srv/_set_box.py
+large_models_msgs/srv/_set_content.py
+large_models_msgs/srv/_set_int32.py
+large_models_msgs/srv/_set_model.py
+large_models_msgs/srv/_set_string.py
+large_models_msgs/srv/_set_transport_object.py

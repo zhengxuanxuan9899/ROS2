@@ -1,0 +1,81 @@
+running egg_info
+creating ../build/large_models/large_models.egg-info
+writing ../build/large_models/large_models.egg-info/PKG-INFO
+writing dependency_links to ../build/large_models/large_models.egg-info/dependency_links.txt
+writing entry points to ../build/large_models/large_models.egg-info/entry_points.txt
+writing requirements to ../build/large_models/large_models.egg-info/requires.txt
+writing top-level names to ../build/large_models/large_models.egg-info/top_level.txt
+writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+reading manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/src/build/large_models/build
+creating /home/ubuntu/ros2_ws/src/build/large_models/build/lib
+creating /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/llm_color_track.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/vocal_detect.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/config.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/__init__.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/vllm_smart_housekeeper.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/vllm_obstacle_avoidance.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/agent_process.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/llm_visual_patrol.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/llm_control_move.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/tts_node.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+copying large_models/vllm_with_camera.py -> /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_color_track.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vocal_detect.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/config.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/__init__.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_smart_housekeeper.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_obstacle_avoidance.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/agent_process.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_visual_patrol.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/llm_control_move.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/tts_node.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+copying /home/ubuntu/ros2_ws/src/build/large_models/build/lib/large_models/vllm_with_camera.py -> /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_color_track.py to llm_color_track.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vocal_detect.py to vocal_detect.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/config.py to config.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_smart_housekeeper.py to vllm_smart_housekeeper.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_obstacle_avoidance.py to vllm_obstacle_avoidance.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/agent_process.py to agent_process.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_visual_patrol.py to llm_visual_patrol.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/llm_control_move.py to llm_control_move.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/tts_node.py to tts_node.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models/vllm_with_camera.py to vllm_with_camera.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index
+creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index/packages
+copying resource/large_models -> /home/ubuntu/ros2_ws/src/install/large_models/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models
+creating /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/llm_control_move.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/tts_node.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/llm_color_track.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/llm_visual_patrol.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/agent_process.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/vllm_obstacle_avoidance.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/vllm_with_camera.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/start.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/vllm_smart_housekeeper.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+copying launch/vocal_detect.launch.py -> /home/ubuntu/ros2_ws/src/install/large_models/share/large_models/launch
+running install_egg_info
+Copying ../build/large_models/large_models.egg-info to /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info
+running install_scripts
+Installing agent_process script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_color_track script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_control_move script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_visual_patrol script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing tts_node script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_obstacle_avoidance script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_smart_housekeeper script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_with_camera script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vocal_detect script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/large_models/install.log'

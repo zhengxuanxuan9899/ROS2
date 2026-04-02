@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0102f2d9a16cdad3c1d4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "ros_robot_controller_msgs__py",
+					"jsonFile" : "directory-ros_robot_controller_msgs__py-63390a1dca9628cbc447.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs/ros_robot_controller_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ros_robot_controller_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ros_robot_controller_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ros_robot_controller_msgs_egg-a409289578838a58f41b.json",
+					"name" : "ament_cmake_python_build_ros_robot_controller_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ros_robot_controller_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ros_robot_controller_msgs-d86b7690ae03a09f4f38.json",
+					"name" : "ament_cmake_python_copy_ros_robot_controller_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs-41b751c83cef19b689ab.json",
+					"name" : "ros_robot_controller_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__cpp-293ba579db3eace38874.json",
+					"name" : "ros_robot_controller_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros_robot_controller_msgs__py::@ad8cb82c907a5dffb0fb",
+					"jsonFile" : "target-ros_robot_controller_msgs__py-c5bdfaa4e0269cbf73d2.json",
+					"name" : "ros_robot_controller_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_generator_c-5c9a22c6f632af19815b.json",
+					"name" : "ros_robot_controller_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_generator_py-a84769a4e7f1f5d7bda7.json",
+					"name" : "ros_robot_controller_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_generator_type_description-27d27d9ca312620c3b4b.json",
+					"name" : "ros_robot_controller_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_c-2d6c131de7399bc335da.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_cpp-4bdfbba047c0194b2a01.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c-bb94800cb967ab235c22.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp-69912d36b1dd94492822.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_introspection_c-8792e350383152133dd8.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp-5cc6d4c839359a56521e.json",
+					"name" : "ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs_s__rosidl_typesupport_c-3fb2008dd82c31da1a60.json",
+					"name" : "ros_robot_controller_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c-75aea5827354270bcf5c.json",
+					"name" : "ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c-f99c118bdedcebdca8ce.json",
+					"name" : "ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_robot_controller_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_robot_controller_msgs_uninstall-c5c229a4f30ad620ff94.json",
+					"name" : "ros_robot_controller_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6dab866593b21e391c77.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/ros2_ws/src/build/ros_robot_controller_msgs",
+		"source" : "/home/ubuntu/ros2_ws/src/driver/ros_robot_controller_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

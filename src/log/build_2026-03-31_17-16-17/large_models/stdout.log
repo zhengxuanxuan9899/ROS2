@@ -1,0 +1,27 @@
+running egg_info
+writing ../build/large_models/large_models.egg-info/PKG-INFO
+writing dependency_links to ../build/large_models/large_models.egg-info/dependency_links.txt
+writing entry points to ../build/large_models/large_models.egg-info/entry_points.txt
+writing requirements to ../build/large_models/large_models.egg-info/requires.txt
+writing top-level names to ../build/large_models/large_models.egg-info/top_level.txt
+reading manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+writing manifest file '../build/large_models/large_models.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../build/large_models/large_models.egg-info to /home/ubuntu/ros2_ws/src/install/large_models/lib/python3.12/site-packages/large_models-0.0.0-py3.12.egg-info
+running install_scripts
+Installing agent_process script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_color_track script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_control_move script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing llm_visual_patrol script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing tts_node script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_obstacle_avoidance script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_smart_housekeeper script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vllm_with_camera script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+Installing vocal_detect script to /home/ubuntu/ros2_ws/src/install/large_models/lib/large_models
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/large_models/install.log'

@@ -1,0 +1,3 @@
+[console_scripts]
+DDS_qos_pub = DDS_qos_demo.DDS_qos_pub:main
+DDS_qos_sub = DDS_qos_demo.DDS_qos_sub:main

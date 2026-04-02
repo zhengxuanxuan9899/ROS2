@@ -1,0 +1,41 @@
+[2.712s] Invoking command in '/home/ubuntu/ros2_ws/src/action_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data
+[3.313s] running egg_info
+[3.314s] creating ../build/action_demo/action_demo.egg-info
+[3.350s] writing ../build/action_demo/action_demo.egg-info/PKG-INFO
+[3.352s] writing dependency_links to ../build/action_demo/action_demo.egg-info/dependency_links.txt
+[3.352s] writing entry points to ../build/action_demo/action_demo.egg-info/entry_points.txt
+[3.354s] writing requirements to ../build/action_demo/action_demo.egg-info/requires.txt
+[3.354s] writing top-level names to ../build/action_demo/action_demo.egg-info/top_level.txt
+[3.354s] writing manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+[3.419s] reading manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+[3.423s] writing manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+[3.423s] running build
+[3.424s] running build_py
+[3.424s] creating /home/ubuntu/ros2_ws/src/build/action_demo/build
+[3.424s] creating /home/ubuntu/ros2_ws/src/build/action_demo/build/lib
+[3.424s] creating /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+[3.424s] copying action_demo/action_server.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+[3.424s] copying action_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+[3.424s] copying action_demo/action_client.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+[3.425s] running install
+[3.439s] running install_lib
+[3.475s] creating /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+[3.475s] copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/action_server.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+[3.476s] copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+[3.476s] copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/action_client.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+[3.477s] byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/action_server.py to action_server.cpython-312.pyc
+[3.479s] byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/__init__.py to __init__.cpython-312.pyc
+[3.481s] byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/action_client.py to action_client.cpython-312.pyc
+[3.481s] running install_data
+[3.482s] creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index
+[3.482s] creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index
+[3.483s] creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index/packages
+[3.483s] copying resource/action_demo -> /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index/packages
+[3.483s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo
+[3.485s] running install_egg_info
+[3.532s] Copying ../build/action_demo/action_demo.egg-info to /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo-0.0.0-py3.12.egg-info
+[3.533s] running install_scripts
+[3.810s] Installing action_client script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+[3.811s] Installing action_server script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+[3.812s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/action_demo/install.log'
+[4.071s] Invoked command in '/home/ubuntu/ros2_ws/src/action_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/action_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/action_demo build --build-base /home/ubuntu/ros2_ws/src/build/action_demo/build install --record /home/ubuntu/ros2_ws/src/build/action_demo/install.log --single-version-externally-managed install_data

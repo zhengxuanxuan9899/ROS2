@@ -1,0 +1,39 @@
+running egg_info
+creating ../build/action_demo/action_demo.egg-info
+writing ../build/action_demo/action_demo.egg-info/PKG-INFO
+writing dependency_links to ../build/action_demo/action_demo.egg-info/dependency_links.txt
+writing entry points to ../build/action_demo/action_demo.egg-info/entry_points.txt
+writing requirements to ../build/action_demo/action_demo.egg-info/requires.txt
+writing top-level names to ../build/action_demo/action_demo.egg-info/top_level.txt
+writing manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+reading manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+writing manifest file '../build/action_demo/action_demo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/src/build/action_demo/build
+creating /home/ubuntu/ros2_ws/src/build/action_demo/build/lib
+creating /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+copying action_demo/action_server.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+copying action_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+copying action_demo/action_client.py -> /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/action_server.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+copying /home/ubuntu/ros2_ws/src/build/action_demo/build/lib/action_demo/action_client.py -> /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo
+byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/action_server.py to action_server.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo/action_client.py to action_client.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index
+creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index/packages
+copying resource/action_demo -> /home/ubuntu/ros2_ws/src/install/action_demo/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/src/install/action_demo/share/action_demo
+running install_egg_info
+Copying ../build/action_demo/action_demo.egg-info to /home/ubuntu/ros2_ws/src/install/action_demo/lib/python3.12/site-packages/action_demo-0.0.0-py3.12.egg-info
+running install_scripts
+Installing action_client script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+Installing action_server script to /home/ubuntu/ros2_ws/src/install/action_demo/lib/action_demo
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/action_demo/install.log'

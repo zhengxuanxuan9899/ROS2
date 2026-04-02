@@ -1,0 +1,36 @@
+[2.240s] Invoking command in '/home/ubuntu/ros2_ws/src/launch_demo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/launch_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/launch_demo build --build-base /home/ubuntu/ros2_ws/src/build/launch_demo/build install --record /home/ubuntu/ros2_ws/src/build/launch_demo/install.log --single-version-externally-managed install_data
+[2.980s] running egg_info
+[2.981s] creating ../build/launch_demo/launch_demo.egg-info
+[3.017s] writing ../build/launch_demo/launch_demo.egg-info/PKG-INFO
+[3.018s] writing dependency_links to ../build/launch_demo/launch_demo.egg-info/dependency_links.txt
+[3.019s] writing requirements to ../build/launch_demo/launch_demo.egg-info/requires.txt
+[3.019s] writing top-level names to ../build/launch_demo/launch_demo.egg-info/top_level.txt
+[3.019s] writing manifest file '../build/launch_demo/launch_demo.egg-info/SOURCES.txt'
+[3.135s] reading manifest file '../build/launch_demo/launch_demo.egg-info/SOURCES.txt'
+[3.136s] writing manifest file '../build/launch_demo/launch_demo.egg-info/SOURCES.txt'
+[3.137s] running build
+[3.139s] running build_py
+[3.139s] creating /home/ubuntu/ros2_ws/src/build/launch_demo/build
+[3.140s] creating /home/ubuntu/ros2_ws/src/build/launch_demo/build/lib
+[3.141s] creating /home/ubuntu/ros2_ws/src/build/launch_demo/build/lib/launch_demo
+[3.142s] copying launch_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/launch_demo/build/lib/launch_demo
+[3.142s] running install
+[3.151s] running install_lib
+[3.195s] creating /home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages/launch_demo
+[3.195s] copying /home/ubuntu/ros2_ws/src/build/launch_demo/build/lib/launch_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages/launch_demo
+[3.197s] byte-compiling /home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages/launch_demo/__init__.py to __init__.cpython-312.pyc
+[3.198s] running install_data
+[3.198s] creating /home/ubuntu/ros2_ws/src/install/launch_demo/share/ament_index
+[3.199s] creating /home/ubuntu/ros2_ws/src/install/launch_demo/share/ament_index/resource_index
+[3.199s] creating /home/ubuntu/ros2_ws/src/install/launch_demo/share/ament_index/resource_index/packages
+[3.200s] copying resource/launch_demo -> /home/ubuntu/ros2_ws/src/install/launch_demo/share/ament_index/resource_index/packages
+[3.200s] copying package.xml -> /home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo
+[3.200s] creating /home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/launch
+[3.200s] copying launch/single_node.launch.py -> /home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/launch
+[3.201s] copying launch/multi_node.launch.py -> /home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/launch
+[3.201s] copying launch/remapping.launch.py -> /home/ubuntu/ros2_ws/src/install/launch_demo/share/launch_demo/launch
+[3.203s] running install_egg_info
+[3.247s] Copying ../build/launch_demo/launch_demo.egg-info to /home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages/launch_demo-0.0.0-py3.12.egg-info
+[3.247s] running install_scripts
+[3.605s] writing list of installed files to '/home/ubuntu/ros2_ws/src/build/launch_demo/install.log'
+[3.800s] Invoked command in '/home/ubuntu/ros2_ws/src/launch_demo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ubuntu/ros2_ws/src/build/launch_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/src/install/launch_demo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/launch_demo build --build-base /home/ubuntu/ros2_ws/src/build/launch_demo/build install --record /home/ubuntu/ros2_ws/src/build/launch_demo/install.log --single-version-externally-managed install_data

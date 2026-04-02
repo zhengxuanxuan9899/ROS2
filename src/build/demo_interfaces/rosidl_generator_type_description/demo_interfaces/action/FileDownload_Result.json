@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "demo_interfaces/action/FileDownload_Result",
+      "fields": [
+        {
+          "name": "current_size",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "demo_interfaces/action/FileDownload_Result",
+      "hash_string": "RIHS01_1aac450aa084ac66e890d33de4ee022a87108a25d38b9b857a9132e171048a9c"
+    }
+  ]
+}

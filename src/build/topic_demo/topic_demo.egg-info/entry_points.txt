@@ -1,0 +1,3 @@
+[console_scripts]
+topic_custom_pub = topic_demo.topic_pub:main
+topic_custom_sub = topic_demo.topic_sub:main

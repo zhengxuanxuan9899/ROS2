@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from demo_interfaces/action/FileDownload.action
+// generated code does not contain a copyright notice
+
+
+module demo_interfaces {
+  module action {
+    struct FileDownload_Goal {
+      int32 file_size;
+    };
+    struct FileDownload_Result {
+      int32 current_size;
+    };
+    struct FileDownload_Feedback {
+      float completion_percentage;
+    };
+  };
+};

@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "large_models_msgs/srv/SetInt32_Request",
+      "fields": [
+        {
+          "name": "data",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "large_models_msgs/srv/SetInt32_Request",
+      "hash_string": "RIHS01_b5e59690275e2f4ab04698fd026eca6833e87b028954a93687ab97fc00772a13"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+mecanum = controller.mecanum:main

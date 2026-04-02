@@ -1,0 +1,40 @@
+running egg_info
+creating ../build/topic_demo/topic_demo.egg-info
+writing ../build/topic_demo/topic_demo.egg-info/PKG-INFO
+writing dependency_links to ../build/topic_demo/topic_demo.egg-info/dependency_links.txt
+writing entry points to ../build/topic_demo/topic_demo.egg-info/entry_points.txt
+writing requirements to ../build/topic_demo/topic_demo.egg-info/requires.txt
+writing top-level names to ../build/topic_demo/topic_demo.egg-info/top_level.txt
+writing manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+reading manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+writing manifest file '../build/topic_demo/topic_demo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/ros2_ws/src/build/topic_demo/build
+creating /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib
+creating /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+copying topic_demo/topic_sub.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+copying topic_demo/__init__.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+copying topic_demo/topic_pub.py -> /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo
+running install
+running install_lib
+creating /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/topic_sub.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/__init__.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+copying /home/ubuntu/ros2_ws/src/build/topic_demo/build/lib/topic_demo/topic_pub.py -> /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo
+byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/topic_sub.py to topic_sub.cpython-312.pyc
+Sorry: IndentationError: unexpected indent (topic_sub.py, line 27)
+byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo/topic_pub.py to topic_pub.cpython-312.pyc
+running install_data
+creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index
+creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index
+creating /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index/packages
+copying resource/topic_demo -> /home/ubuntu/ros2_ws/src/install/topic_demo/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/ros2_ws/src/install/topic_demo/share/topic_demo
+running install_egg_info
+Copying ../build/topic_demo/topic_demo.egg-info to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/python3.12/site-packages/topic_demo-0.0.0-py3.12.egg-info
+running install_scripts
+Installing topic_custom_pub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+Installing topic_custom_sub script to /home/ubuntu/ros2_ws/src/install/topic_demo/lib/topic_demo
+writing list of installed files to '/home/ubuntu/ros2_ws/src/build/topic_demo/install.log'
